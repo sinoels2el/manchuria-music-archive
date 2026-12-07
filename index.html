@@ -160,7 +160,63 @@
                   font-size:42px;
              }
         
-    </style>
+           .document-intro {
+               font-size: 15px;
+               line-height: 1.9;
+               margin-bottom: 30px;
+           }
+
+           .document-intro a {
+               color: #666;
+               text-decoration: underline;
+           }
+
+           .archive-tree {
+               margin-top: 25px;
+           }
+
+           .archive-year {
+               border-bottom: 1px solid #ddd;
+               padding: 14px 0;
+           }
+
+           .archive-year > summary {
+               font-size: 20px;
+               cursor: pointer;
+           }
+
+           .archive-date {
+               margin: 15px 0 15px 25px;
+           }
+
+           .archive-date > summary {
+               font-size: 16px;
+               cursor: pointer;
+           }
+
+           .broadcast-group {
+               margin: 15px 0 20px 25px;
+               padding-left: 15px;
+               border-left: 1px solid #ddd;
+           }
+
+           .broadcast-group h4 {
+               font-size: 14px;
+               color: #666;
+               margin: 18px 0 10px;
+           }
+
+           .archive-song {
+               font-size: 15px;
+               margin: 10px 0;
+           }
+
+           .archive-pending {
+               font-size: 13px;
+               color: #999;
+           }
+    
+     </style>
 </head>
 <body>
 
@@ -242,10 +298,11 @@
             </button>
 
             <div class="submenu">
-                <button onclick="showSource(this)">
+                <button onclick="showSource(this)"
+                        data-source="shirato2013">
                     白戸健一郎（2013）
                 </button>
-                </div>
+            </div>
 
             <button onclick="showSource(this)"
                     data-i18n="records"
@@ -271,6 +328,7 @@
         </footer>
     
     <script src="languages.js"></script>
+    <script src="shirato2013.js"></script>
     <script>
         const sourceContents = {
 
@@ -293,7 +351,12 @@
                button.textContent.trim();
 
 
-           if (name === "編者の言葉") {
+           if (name === "shirato2013"){
+
+               document.getElementById("source-content").innerHTML=
+                   renderShirato(currentLanguage);
+          
+           }else if (name === "編者の言葉") {
 
                document.getElementById("source-content").innerHTML =
                    editorNotes[currentLanguage];
