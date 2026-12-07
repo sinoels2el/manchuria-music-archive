@@ -11,13 +11,48 @@
             font-family: serif;
             margin: 40px;
         }
+        
+        .layout {
+            display: flex;
+            min-height: 500px;
+        }
+
+        .sidebar {
+            width: 180px;
+            flex-shrink: 0;
+            padding: 20px;
+            border-right: 1px solid #ccc;
+        }
+
+        .content {
+            flex: 1;
+            padding: 20px 30px;
+        }   
     </style>
 </head>
 <body>
-    <h1>Manchuria Music Archive</h1>
-    <p>昭和七年-昭和二十年</p>
+    <h1>滿洲音樂資料</h1>
+    <p>昭和七年 ― 昭和二十年</p>
     <hr>
-    <p>An independent research project.</p>
-    <p>Under construction.</p>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h3>資料來源</h3>
+            <p>全部資料</p>
+            <p>新京日日新聞</p>
+            <p>滿洲日日新聞</p>
+            <p>盛京時報</p>
+            <p>滿洲放送年鑑</p>
+            <p>唱片資料</p>
+            <p>其他資料</p>
+        </aside>
+
+        <section class="content">
+            <h2>全部資料</h2>
+            <p>Under construction.</p>
+        </section>
+
+    </div>
 </body>
 </html>
