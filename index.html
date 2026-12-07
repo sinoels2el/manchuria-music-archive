@@ -101,15 +101,44 @@
             .top-header {
                 flex-direction: column;
                 align-items: stretch;
-        }
+            }
 
-        .notice {
-            width: 100%;
-        }
-    }
+             .notice {
+                width: 100%;
+             }
+       }
+
+             .language-switch {
+                 display: flex;
+                 justify-content: flex-end;
+                 gap: 15px;
+                 margin-bottom: 10px;
+             }
+
+             .language-switch button {
+                 background: none;
+                 border: none;
+                 padding: 4px;
+                 font-family: inherit;
+                 font-size: 13px;
+                 cursor: pointer;
+                 color: #666;
+             }
+
+             .language-switch button:hover {
+                 color: black;
+                 text-decoration: underline;
+             }
     </style>
 </head>
 <body>
+
+    
+    <div class="language-switch">
+        <button onclick="setLanguage('sc')">简体中文</button>
+        <button onclick="setLanguage('tc')">繁體中文</button>
+        <button onclick="setLanguage('jp')">日本語</button>
+    </div>
     
     <div class="top-header">
         
