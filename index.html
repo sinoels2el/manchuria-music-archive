@@ -162,17 +162,28 @@
     <div class="layout">
 
         <aside class="sidebar">
-            <h3>編者より</h3>
+            
+              <h3 data-i18n="editor">編者より</h3>
 
-            <button onclick="showSource(this)">編者の言葉</button>
-            <button onclick="showSource(this)">編纂進捗</button>
-            <button onclick="showSource(this)">利用案内</button>
+              <button onclick="showSource(this)"
+                      data-i18n="editor-note"
+                      data-source="編者の言葉">編者の言葉</button>
+
+              <button onclick="showSource(this)"
+                      data-i18n="progress"
+                      data-source="編纂進捗">編纂進捗</button>
+
+              <button onclick="showSource(this)"
+                      data-i18n="guide"
+                      data-source="利用案内">利用案内</button>
 
             <hr>
             
-            <h3>資料來源</h3>
+            <h3 data-i18n="source">資料來源</h3>
 
-            <button class="active" onclick="showSource(this)">全部資料</button>
+            <button class="active" onclick="showSource(this)"
+                    data-i18n="all"
+                    data-source="全部資料">全部資料</button>
 
             <button onclick="showSource(this)">新京日日新聞</button>
 
@@ -183,7 +194,7 @@
             <button onclick="showSource(this)">滿洲放送年鑑</button>
             
             <button onclick="toggleMenu(this)">
-                學術文獻
+                <span data-i18n="academic">學術文獻</span>
                 <span class="arrow">▸</span>
             </button>
 
@@ -195,7 +206,9 @@
 
             <button onclick="showSource(this)">唱片資料</button>
 
-            <button onclick="showSource(this)">其他資料</button>
+            <button onclick="showSource(this)"
+                    data-i18n="other"
+                    data-source="其他資料">其他資料</button>
         </aside>
 
         <section class="content">
@@ -224,9 +237,10 @@
         
        function showSource(button) {
 
-           const name = button.textContent.trim();
+           const name = button.dataset.source||button.textContent.trim();
 
-           document.getElementById("source-title").textContent = name;
+           document.getElementById("source-title").textContent = 
+               button.textContent.trim();
 
            document.getElementById("source-content").innerHTML =
                sourceContents[name] || "<p>Under construction.</p>";
@@ -278,6 +292,12 @@
                 }
 
             });
+                const activeButton =
+                    document.querySelector(".sidebar button.active");
+
+                if (activeButton) {
+                    showSource(activeButton);
+                }
          }
     </script>
 </body>
