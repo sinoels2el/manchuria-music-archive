@@ -244,8 +244,18 @@
            document.getElementById("source-title").textContent = 
                button.textContent.trim();
 
-           document.getElementById("source-content").innerHTML =
+
+           if (name === "編者の言葉") {
+
+               document.getElementById("source-content").innerHTML =
+                   editorNotes[currentLanguage];
+
+           } else {
+
+               document.getElementById("source-content").innerHTML =
                sourceContents[name] || "<p>Under construction.</p>";
+
+             }
 
            document.querySelectorAll(".sidebar button").forEach(function(item) {
                item.classList.remove("active");
