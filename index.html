@@ -51,6 +51,26 @@
             background-color: #e8e8e8;
             font-weight: bold;
         } 
+
+        .submenu {
+            display: none;
+            padding-left: 15px;
+            border-left: 1px solid #ddd;
+            margin-left: 10px;
+        }
+
+       .submenu.open {
+           display: block;
+        }
+
+       .submenu button {
+           font-size: 14px;
+        }
+
+       .arrow {
+           float: right;
+           font-size: 12px;
+        }
     </style>
 </head>
 <body>
@@ -72,6 +92,17 @@
             <button onclick="showSource(this)">盛京時報</button>
 
             <button onclick="showSource(this)">滿洲放送年鑑</button>
+            
+            <button onclick="toggleMenu(this)">
+                學術文獻
+                <span class="arrow">▸</span>
+            </button>
+
+            <div class="submenu">
+                <button onclick="showSource(this)">
+                    白戸健一郎（2013）
+                </button>
+                </div>
 
             <button onclick="showSource(this)">唱片資料</button>
 
@@ -95,6 +126,19 @@
 
             button.classList.add("active");
        }
+        function toggleMenu(button) {
+            const submenu = button.nextElementSibling;
+
+            submenu.classList.toggle("open");
+
+            const arrow = button.querySelector(".arrow");
+
+            if (submenu.classList.contains("open")) {
+                arrow.textContent = "▾";
+            } else {
+                arrow.textContent = "▸";
+            }
+      }
     </script>
 </body>
 </html>
