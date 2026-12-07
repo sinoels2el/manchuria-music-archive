@@ -13,7 +13,9 @@ const translations = {
         "academic": "学术文献",
         "records": "唱片资料",
         "other": "其他资料",
-        "pending": "资料整理中"
+        "pending": "资料整理中",
+        "notice-001":"文献库建立",
+        "notice-002":"文献资料增补",
     },
 
     tc: {
@@ -28,7 +30,9 @@ const translations = {
         "academic": "學術文獻",
         "records": "唱片資料",
         "other": "其他資料",
-        "pending": "資料整理中"
+        "pending": "資料整理中",
+        "notice-001":"資料庫開設",
+        "notice-002":"文獻資料增補",
     },
 
     jp: {
@@ -43,7 +47,9 @@ const translations = {
         "academic": "學術文獻",
         "records": "レコード資料",
         "other": "その他の資料",
-        "pending": "資料整理中"
+        "pending": "資料整理中",
+        "notice-001":"資料庫開設",
+        "notice002":"文獻資料追加",
     },
 
     en: {
@@ -59,6 +65,8 @@ const translations = {
         "records": "Recordings",
         "other": "Other Materials",
         "pending": "Materials forthcoming"
+        "notice-001":"Archive launched",
+        "notice_002":"New archival matercials added",
     }
 }
 const editorNotes = {
