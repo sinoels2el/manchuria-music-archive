@@ -71,12 +71,63 @@
            float: right;
            font-size: 12px;
         }
+
+        .top-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .notice {
+            width: 300px;
+            border: 1px solid #aaa;
+            padding: 15px 20px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        .notice h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .notice p {
+            margin: 8px 0;
+        }
+
+        @media (max-width: 600px) {
+            .top-header {
+                flex-direction: column;
+                align-items: stretch;
+        }
+
+        .notice {
+            width: 100%;
+        }
+    }
     </style>
 </head>
 <body>
-    <h1>滿洲音樂資料</h1>
-    <p>昭和七年 ― 昭和二十年</p>
-    <hr>
+    
+    <div class="top-header">
+        
+        <div class="site-title">
+            <h1>滿洲音樂資料</h1>
+            <p>昭和七年 ― 昭和二十年</p>
+        </div>
+
+        <div class="notice">
+            <h3>お知らせ</h3>
+            <hr>
+            <p>2026.12.07　資料庫開設</p>
+            <p>2026.12.07　文獻資料追加</p>
+        </div>
+
+    </div>
+
+<hr>
 
     <div class="layout">
 
@@ -111,7 +162,10 @@
 
         <section class="content">
             <h2 id="source-title">全部資料</h2>
-            <p>Under construction.</p>
+
+            <div id="source-content">
+                <p>Under construction.</p>
+            </div>
         </section>
 
     </div>
