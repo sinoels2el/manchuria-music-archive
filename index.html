@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -133,9 +133,9 @@
              .editor-credit {
                  font-size: 11px;
                  color: #999;
-                 font-weight:normal
+                 font-weight:normal;
                  letter-spacing: 0.5px;
-                 white-space:nowrap
+                 white-space:nowrap;
              }
         
              .site-footer {
@@ -156,7 +156,7 @@
                  gap: 16px;
                  flex-wrap: wrap;
              }
-             .tittle-row h1{
+             .title-row h1{
                   font-size:42px;
              }
         
@@ -361,8 +361,9 @@
                 }
          }
         const savedLanguage=
-            localStorage.getItem("prederredLanguage")||"tc";
-            setLanguage(savedLanguage);
+            localStorage.getItem("preferredLanguage")||"tc";
+        
+        setLanguage(savedLanguage);
     </script>
 </body>
 </html>
