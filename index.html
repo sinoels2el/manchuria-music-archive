@@ -27,7 +27,30 @@
         .content {
             flex: 1;
             padding: 20px 30px;
-        }   
+        }
+
+        .sidebar button {
+            display: block;
+            width: 100%;
+            background: transparent;
+            border: none;
+            text-align: left;
+            font-family: inherit;
+            font-size: 16px;
+            color: inherit;
+            padding: 10px 8px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .sidebar button:hover {
+            background-color: #f2f2f2;
+        }
+
+        .sidebar button.active {
+            background-color: #e8e8e8;
+            font-weight: bold;
+        } 
     </style>
 </head>
 <body>
@@ -39,20 +62,40 @@
 
         <aside class="sidebar">
             <h3>資料來源</h3>
-            <p>全部資料</p>
-            <p>新京日日新聞</p>
-            <p>滿洲日日新聞</p>
-            <p>盛京時報</p>
-            <p>滿洲放送年鑑</p>
-            <p>唱片資料</p>
-            <p>其他資料</p>
+
+            <button class="active" onclick="showSource(this)">全部資料</button>
+
+            <button onclick="showSource(this)">新京日日新聞</button>
+
+            <button onclick="showSource(this)">滿洲日日新聞</button>
+
+            <button onclick="showSource(this)">盛京時報</button>
+
+            <button onclick="showSource(this)">滿洲放送年鑑</button>
+
+            <button onclick="showSource(this)">唱片資料</button>
+
+            <button onclick="showSource(this)">其他資料</button>
         </aside>
 
         <section class="content">
-            <h2>全部資料</h2>
+            <h2 id="source-tittle">全部資料</h2>
             <p>Under construction.</p>
         </section>
 
     </div>
+    <script>
+        function showSource(button) {
+
+            document.getElementById("source-title").textContent =
+                button.textContent;
+
+            document.querySelectorAll(".sidebar button").forEach(function(item) {
+                item.classList.remove("active");
+            });
+
+            button.classList.add("active");
+       }
+    </script>
 </body>
 </html>
