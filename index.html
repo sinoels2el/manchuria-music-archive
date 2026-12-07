@@ -144,7 +144,7 @@
     <div class="top-header">
         
         <div class="site-title">
-            <h1>滿洲音樂資料</h1>
+            <h1 data-i18n="site-title">滿洲音樂資料</h1>
             <p>昭和七年 ― 昭和二十年</p>
         </div>
 
@@ -256,6 +256,33 @@
                 arrow.textContent = "▸";
             }
        }
+
+
+        let currentLanguage = "tc";
+
+        function setLanguage(lang) {
+
+            if (!translations[lang]) return;
+
+            currentLanguage = lang;
+
+            document.documentElement.lang = {
+                sc: "zh-Hans",
+                tc: "zh-Hant",
+                jp: "ja",
+                en: "en"
+            }[lang];
+
+            document.querySelectorAll("[data-i18n]").forEach(function(element) {
+
+                const key = element.dataset.i18n;
+
+                if (translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+
+            });
+         }
     </script>
 </body>
 </html>
