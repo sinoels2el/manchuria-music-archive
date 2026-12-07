@@ -106,7 +106,7 @@
              .notice {
                 width: 100%;
              }
-       }
+        }
 
              .language-switch {
                  display: flex;
@@ -131,9 +131,11 @@
              }
 
              .editor-credit {
-                 font-size: 13px;
-                 color: #666;
-                 letter-spacing: 1px;
+                 font-size: 11px;
+                 color: #999;
+                 font-weight:normal
+                 letter-spacing: 0.5px;
+                 white-space:nowrap
              }
         
              .site-footer {
@@ -147,6 +149,12 @@
 
              .site-footer p {
                  margin: 5px 0;
+             }
+             .title-row {
+                 display: flex;
+                 align-items: baseline;
+                 gap: 16px;
+                 flex-wrap: wrap;
              }
     </style>
 </head>
@@ -162,13 +170,13 @@
     
     <div class="top-header">
         
-        <div class="site-title">
+        <div class="site-row">
             <h1 data-i18n="site-title">滿洲音樂資料</h1>
-            <p>昭和七年 ― 昭和二十年</p>
-            <p class="editor-credit">
-                <span data-i18n="compiled-by">編纂</span>・Jiayi Sun
-            </p>
+            <span class="editor-credit">
+                  <span data-i18n="compiled-by">編纂</span>·Sissel Sun
+            </span>
         </div>
+        <p>昭和七年-昭和二十年</p>
 
         <div class="notice">
             <h3>お知らせ</h3>
