@@ -266,10 +266,6 @@ function hasRecordDetails(record) {
         record.audio?.trim() ||
         record.link?.trim() ||
         record.analysis?.trim() ||
-        record.lyricist?.trim() ||
-        record.composer?.trim() ||
-        record.singer?.trim() ||
-        record.performer?.trim() ||
         record.images?.length
     );
 
