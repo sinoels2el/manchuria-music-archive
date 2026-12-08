@@ -262,6 +262,80 @@
 
         <aside class="sidebar">
             
+               <h3 data-i18n="browse">檢索分類</h3>
+
+               <button onclick="toggleMenu(this)">
+                   <span data-i18n="sources">資料來源</span>
+                   <span class="arrow">▸</span>
+               </button>
+
+               <div class="submenu">
+
+                   <button class="active"
+                       onclick="showSource(this)"
+                       data-i18n="all"
+                       data-source="全部資料">
+                       全部資料
+                   </button>
+
+                   <button onclick="showSource(this)">
+                       新京日日新聞
+                   </button>
+
+                   <button onclick="showSource(this)">
+                       滿洲日日新聞
+                   </button>
+
+                   <button onclick="showSource(this)">
+                       盛京時報
+                   </button>
+
+                   <button onclick="showSource(this)">
+                       滿洲放送年鑑
+                   </button>
+
+                   <button onclick="toggleMenu(this)">
+                       <span data-i18n="academic">學術文獻</span>
+                       <span class="arrow">▸</span>
+                   </button>
+
+                   <div class="submenu">
+                      <button onclick="showSource(this)"
+                        data-source="shirato2013">
+                        白戸健一郎（2013）
+                   </button>
+               </div>
+
+               <button onclick="showSource(this)"
+                   data-i18n="records"
+                   data-source="唱片資料">
+                   唱片資料
+                </button>
+
+                <button onclick="showSource(this)"
+                    data-i18n="other"
+                    data-source="其他資料">
+                    其他資料
+                </button>
+
+            </div>
+
+            <button onclick="toggleMenu(this)">
+                <span data-i18n="sound-types">聲音類型</span>
+                <span class="arrow">▸</span>
+            </button>
+
+        <div class="submenu" id="category-menu">
+  </div>
+
+             <button onclick="toggleMenu(this)">
+                <span data-i18n="composers">作曲者</span>
+                <span class="arrow">▸</span>
+             </button>
+
+         <div class="submenu" id="composer-menu">
+  </div>
+        
               <h3 data-i18n="editor">編者より</h3>
 
               <button onclick="showSource(this)"
