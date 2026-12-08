@@ -17,6 +17,10 @@ const translations = {
         "compiled-by":"编纂",
         "notice-001":"文献库建立",
         "notice-002":"文献资料增补",
+        "browse": "检索分类",
+        "sound-types": "声音类型",
+        "composers": "作曲者",
+
     },
 
     tc: {
@@ -35,6 +39,9 @@ const translations = {
         "compiled-by": "編纂",
         "notice-001":"資料庫開設",
         "notice-002":"文獻資料增補",
+        "browse": "檢索分類",
+        "sound-types": "聲音類型",
+        "composers": "作曲者",
     },
 
     jp: {
@@ -53,6 +60,9 @@ const translations = {
         "compiled-by":"編纂",
         "notice-001":"資料庫開設",
         "notice-002":"文獻資料追加",
+        "browse": "檢索分類",
+        "sound-types": "音聲分類",
+        "composers": "作曲者",
     },
 
     en: {
@@ -71,6 +81,9 @@ const translations = {
         "compiled-by":"Compiled by",
         "notice-001":"Archive launched",
         "notice-002":"New archival matercials added",
+        "browse": "Browse by",
+        "sound-types": "Sound Type",
+        "composers": "Composer",
     }
 }
 const editorNotes = {
