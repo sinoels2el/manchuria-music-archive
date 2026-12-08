@@ -152,9 +152,8 @@ function showCategory(button) {
     document.getElementById("source-content").innerHTML =
         renderCategoryContents(activeSoundCategory, currentLanguage);
 }
-const categoryImages={
-    "children":"children.jpg"
-};
+const categoryImages={ };
+
 function renderCategoryContents(categoryId, lang) {
 
     if (typeof soundRecords === "undefined") {
