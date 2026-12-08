@@ -270,3 +270,72 @@ function hasRecordDetails(record) {
     );
 
 }
+
+function searchArchive(keyword) {
+
+    const query = keyword.trim().toLowerCase();
+
+    if (!query) {
+        const button = document.querySelector(
+            '[data-source="全部資料"]'
+        );
+
+        if (button) showSource(button);
+        return;
+    }
+
+    const results = soundRecords.filter(record => {
+
+        const searchableText = [
+            record.title,
+            record.lyrics,
+            record.composer,
+            record.lyricist,
+            record.singer,
+            record.performer
+        ].join(" ").toLowerCase();
+
+        return searchableText.includes(query);
+
+    });
+
+    document.querySelectorAll(".sidebar button").forEach(button => {
+        button.classList.remove("active");
+    });
+
+    document.getElementById("source-title").textContent =
+        "検索結果";
+
+    document.getElementById("source-content").innerHTML = `
+
+        <p>共 ${results.length} 條資料</p>
+
+        ${results.map(record => `
+
+            <div class="category-record">
+
+                <button
+                    type="button"
+                    class="record-title ${hasRecordDetails(record) ? 'record-complete' : 'record-incomplete'}"
+                    onclick="showRecordDetail(${soundRecords.indexOf(record)})">
+
+                    <span>${record.title}</span>
+                    <span class="record-arrow">›</span>
+
+                </button>
+
+                <p class="record-meta">
+                    ${record.date} ·
+                    ${record.channel === 1 ? "第一放送" : "第二放送"} ·
+                    ${record.type}
+                </p>
+
+            </div>
+
+        `).join("")}
+
+        ${results.length === 0 ? "<p>未找到相關資料。</p>" : ""}
+
+    `;
+
+}
