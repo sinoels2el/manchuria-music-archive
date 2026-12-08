@@ -2,7 +2,7 @@
 const translations = {
 
     sc: {
-        "site-title": "满洲音乐资料",
+        "site-title": "满洲声音资料",
         "notice": "公告",
         "editor": "编者的话",
         "editor-note": "编者寄语",
@@ -24,7 +24,7 @@ const translations = {
     },
 
     tc: {
-        "site-title": "滿洲音樂資料",
+        "site-title": "滿洲聲音資料",
         "notice": "公告",
         "editor": "編者的話",
         "editor-note": "編者寄語",
@@ -45,7 +45,7 @@ const translations = {
     },
 
     jp: {
-        "site-title": "滿洲音樂資料",
+        "site-title": "滿洲音聲資料",
         "notice": "お知らせ",
         "editor": "編者より",
         "editor-note": "編者の言葉",
@@ -66,7 +66,7 @@ const translations = {
     },
 
     en: {
-        "site-title": "Manchuria Music Archive",
+        "site-title": "Manchuria Sound Archive",
         "notice": "Announcements",
         "editor": "From the Editor",
         "editor-note": "Editor's Note",
