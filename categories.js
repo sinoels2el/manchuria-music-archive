@@ -138,6 +138,9 @@ let activeSoundCategory = null;
 
 function showCategory(button) {
 
+    activeSearchQuery=null;
+    document.getElemrntById("archive-search-input").value="";
+
     activeSoundCategory = button.dataset.category;
 
     document.querySelectorAll(".sidebar button").forEach(item => {
@@ -214,7 +217,7 @@ function showRecordDetail(recordIndex) {
         <button
             onclick="backToCategory()"
             style="background:#f5f5f5; border:1px solid #ddd; padding:8px 16px; cursor:pointer; font:inherit;">
-            ← 返回目錄
+            ← ${activeSearchQuery?"返回檢索結果":"返回目錄"}
         </button>
 
         <div class="record-detail">
@@ -247,6 +250,11 @@ function showRecordDetail(recordIndex) {
 
 function backToCategory() {
 
+    if (activeSearchQuery){
+        searchArchive(activeSearchQuery);
+        return;
+    }
+
     const button = Array.from(
         document.querySelectorAll("[data-category]")
     ).find(
@@ -271,9 +279,13 @@ function hasRecordDetails(record) {
 
 }
 
+let activeSearchQuery=null;
+
 function searchArchive(keyword) {
 
     const query = keyword.trim().toLowerCase();
+    
+    activeSearchQuery=query||null;
 
     if (!query) {
         const button = document.querySelector(
