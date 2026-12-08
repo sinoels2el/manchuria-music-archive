@@ -368,6 +368,7 @@
     
     <script src="languages.js"></script>
     <script src="shirato2013.js"></script>
+    <script src="categories.js"></script>  
     <script>
         const sourceContents = {
 
@@ -458,11 +459,22 @@
                 const activeButton =
                     document.querySelector(".sidebar button.active");
 
-                if (activeButton) {
-                    showSource(activeButton);
-                }
-         }
-        const savedLanguage=
+                const activeSource = activeButton
+                    ? activeButton.dataset.source
+                    : null;
+
+                renderCategoryMenu(lang);
+
+                const nextButton = activeSource
+                    ? Array.from(
+                    document.querySelectorAll(".sidebar button")
+                    ).find(button => button.dataset.source === activeSource)
+                    : activeButton;
+
+                if (nextButton) {
+                    showSource(nextButton);
+                }        
+            const savedLanguage=
             localStorage.getItem("preferredLanguage")||"tc";
         
         setLanguage(savedLanguage);
