@@ -215,7 +215,35 @@
                font-size: 13px;
                color: #999;
            }
-    
+
+           .category-photo {
+               position: relative;
+               width: 100%;
+               max-width: 800px;
+               margin: 0 auto 20px;
+               overflow: hidden;
+           }
+
+           .category-photo img {
+               display: block;
+               width: 100%;
+               height: auto;
+               filter: grayscale(100%);
+           }
+
+           .category-photo::after {
+               content: "";
+               position: absolute;
+               inset: 0;
+               background: linear-gradient(
+                   to bottom,
+                   transparent 80%,
+                   rgba(255, 255, 255, 0.5) 90%,
+                   #ffffff 100%
+               );
+               pointer-events: none;
+            }   
+        
      </style>
 </head>
 <body>
