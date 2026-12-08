@@ -338,7 +338,27 @@
             border-color: #888888;
             background-color: #ffffff;
         }
-        
+
+        .welcome-page {
+            text-align: center;
+            padding: 25px 0;
+        }
+
+        .welcome-photo {
+            display: block;
+            width: 480px;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        .welcome-text {
+            max-width: 600px;
+            margin: 25px auto 0;
+            line-height: 1.9;
+            text-align: left;
+        }
+           
      </style>
 </head>
 <body>
@@ -488,7 +508,21 @@
             <h2 id="source-title">全部資料</h2>
 
             <div id="source-content">
-                <p>Under construction.</p>
+
+                <div class="welcome-page">
+
+                    <img src="welcome1.jpg"
+                         class="welcome-photo"
+                         alt="">
+
+                    <div class="welcome-text">
+
+                    <!-- 在这里填写欢迎语 -->
+
+                    </div>
+
+                 </div>
+
             </div>
         </section>
 
@@ -505,6 +539,21 @@
     <script>
         const sourceContents = {
 
+            "全部資料": `
+                 <div class="welcome-page">
+
+                     <img src="welcome.jpg"
+                          class="welcome-photo"
+                          alt="">
+
+                     <div class="welcome-text">
+
+                         <p>歡迎收聽滿洲之聲</p>
+
+                     </div>
+
+                </div>
+`,  
             "編者の言葉": `
                  <p>2026.12.07</p>
 
