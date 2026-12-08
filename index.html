@@ -518,6 +518,9 @@
         
        function showSource(button) {
 
+           activeSearchQuery=null;
+           document.getElementById("archive-search-input").value="";
+
            const name = button.dataset.source||button.textContent.trim();
 
            document.getElementById("source-title").textContent = 
