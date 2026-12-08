@@ -572,9 +572,15 @@
 
            const name = button.dataset.source||button.textContent.trim();
 
-           document.getElementById("source-title").textContent = 
-               button.textContent.trim();
-
+           document.getElementById("source-title").textContent =
+               name === "全部資料"
+                   ? ({
+                       sc: "欢迎",
+                       tc: "歡迎",
+                       jp: "ようこそ",
+                       en: "Welcome"
+                   }[currentLanguage] || "歡迎")
+                   : button.textContent.trim();
 
            if (name === "shirato2013"){
 
