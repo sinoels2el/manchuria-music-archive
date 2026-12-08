@@ -178,9 +178,12 @@ function renderCategoryContents(categoryId, lang) {
         <div class="category-record">
 
             <p class="record-title">
-                ${record.link
-                    ? `<a href="${record.link}">${record.title}</a>`
-                    : record.title}
+               <button
+                   type="button"
+                   style="background:none; border:none; padding:0; font:inherit; color:inherit; cursor:pointer; text-align:left;"
+                   onclick="showRecordDetail(${soundRecords.indexOf(record)})">
+                   ${record.title}
+               </button>
             </p>
 
             <p class="record-meta">
@@ -196,4 +199,61 @@ function renderCategoryContents(categoryId, lang) {
         </div>
 
     `).join("");
+}
+function showRecordDetail(recordIndex) {
+
+    const record = soundRecords[recordIndex];
+
+    if (!record) return;
+
+    document.getElementById("source-title").textContent =
+        record.title;
+
+    document.getElementById("source-content").innerHTML = `
+
+        <button
+            onclick="backToCategory()"
+            style="background:#f5f5f5; border:1px solid #ddd; padding:8px 16px; cursor:pointer; font:inherit;">
+            ← 返回目錄
+        </button>
+
+        <div class="record-detail">
+
+            <p>${record.date || ""}</p>
+
+            <p>${record.channel === 1 ? "第一放送" : "第二放送"}</p>
+
+            <p>${record.type || ""}</p>
+
+            <hr>
+
+            <h3>相關圖像</h3>
+            <p>Under construction.</p>
+
+            <h3>音源資料</h3>
+            ${record.link
+                ? `<p><a href="${record.link}" target="_blank" rel="noopener noreferrer">音源連結</a></p>`
+                : "<p>Under construction.</p>"}
+
+            <h3>歌詞</h3>
+            <p>Under construction.</p>
+
+            <h3>史料來源</h3>
+            <p>${record.source || "Under construction."}</p>
+
+        </div>
+    `;
+}
+
+function backToCategory() {
+
+    const button = Array.from(
+        document.querySelectorAll("[data-category]")
+    ).find(
+        item => item.dataset.category === activeSoundCategory
+    );
+
+    if (button) {
+        showCategory(button);
+    }
 }
