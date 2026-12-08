@@ -266,6 +266,55 @@
                 color: #999999;
                 margin: 5px 0;
             }
+
+           /* 歌曲档案按钮 */
+
+           .category-record button.record-title {
+               display: flex;
+               justify-content: space-between;
+               align-items: center;
+               width: 100%;
+               box-sizing: border-box;
+               text-align:17px;
+               font-family: inherit;
+               font-size: 17px;
+               font-weight: normal;
+               color: inherit;
+               border: 1px solid #d2d2d2;
+               border-radius: 0;
+               padding: 10px 15px;
+               margin: 0 0 8px 0;
+               cursor: pointer;
+               transition: background-color 0.2s,
+                           border-color 0.2s;
+           }
+
+           /* 尚未补充详细资料 */
+
+           .category-record .record-incomplete {
+               background-color: #ededed;
+           }
+
+           /* 已有详细资料 */
+
+           .category-record .record-complete {
+               background-color: #ffffff;
+           }
+
+          /* 鼠标悬停效果 */
+
+          .category-record button.record-title:hover {
+              background-color: #e3e3e3;
+              border-color: #999999;
+          }
+
+         /* 右侧箭头 */
+
+         .record-arrow {
+             color: #999999;
+             font-size: 20px;
+         }
+
         
      </style>
 </head>
