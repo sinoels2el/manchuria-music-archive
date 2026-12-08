@@ -492,17 +492,41 @@
                     ? activeButton.dataset.source
                     : null;
 
+                const activeCategory = activeButton
+                    ? activeButton.dataset.category
+                    : null;
+
                 renderCategoryMenu(lang);
 
-                const nextButton = activeSource
-                    ? Array.from(
+                if (activeCategory) {
+
+                const nextButton = Array.from(
                     document.querySelectorAll(".sidebar button")
-                    ).find(button => button.dataset.source === activeSource)
-                    : activeButton;
+                ).find(button =>
+                    button.dataset.category === activeCategory
+                );
+
+                if (nextButton) {
+                    showCategory(nextButton);
+                }
+
+            } else if (activeSource) {
+
+                const nextButton = Array.from(
+                    document.querySelectorAll(".sidebar button")
+                ).find(button =>
+                    button.dataset.source === activeSource
+                );
 
                 if (nextButton) {
                     showSource(nextButton);
-                }       
+                }
+
+            } else if (activeButton) {
+
+                showSource(activeButton);
+
+            }     
         }
             const savedLanguage=
             localStorage.getItem("preferredLanguage")||"tc";
