@@ -314,7 +314,30 @@
              color: #999999;
              font-size: 20px;
          }
+        
+        /* 档案搜索框 */
 
+        .archive-search {
+            margin-bottom: 24px;
+        }
+
+        .archive-search input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 9px 10px;
+            border: 1px solid #cccccc;
+            border-radius: 0;
+            background-color: #f7f7f7;
+            font-family: inherit;
+            font-size: 14px;
+            color: inherit;
+            outline: none;
+        }
+
+        .archive-search input:focus {
+            border-color: #888888;
+            background-color: #ffffff;
+        }
         
      </style>
 </head>
@@ -361,6 +384,14 @@
     <div class="layout">
 
         <aside class="sidebar">
+
+               <div class="archive-search">
+                   <input
+                       type="search"
+                       id="archive-search-input"
+                       placeholder="曲名・歌詞"
+                       aria-label="曲名・歌詞">
+               </div>
             
                <h3 data-i18n="browse">檢索分類</h3>
 
