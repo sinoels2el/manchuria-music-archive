@@ -1,0 +1,189 @@
+const soundCategories = [
+
+    {
+        id: "songs",
+        name: ["歌曲・歌谣", "歌曲・歌謠", "歌曲・歌謠", "Songs & Vocal Music"],
+        children: [
+            ["popular", "流行歌曲", "流行歌曲", "流行歌", "Popular Songs"],
+            ["national", "国民歌谣・军歌", "國民歌謠・軍歌", "國民歌謠・軍歌", "National & Military Songs"],
+            ["folk", "民谣", "民謠", "民謠", "Folk Songs"],
+            ["choral", "合唱・重唱", "合唱・重唱", "合唱・重唱", "Choral & Ensemble Singing"],
+            ["song-suite", "歌谣组曲", "歌謠組曲", "歌謠組曲", "Song Suites"]
+        ]
+    },
+
+    {
+        id: "instrumental",
+        name: ["器乐・西洋音乐", "器樂・西洋音樂", "器樂・西洋音樂", "Instrumental & Western Music"],
+        children: [
+            ["orchestral", "交响乐・管弦乐", "交響樂・管弦樂", "交響樂・管弦樂", "Symphonic & Orchestral Music"],
+            ["chamber", "室内乐", "室內樂", "室內樂", "Chamber Music"],
+            ["light", "轻音乐", "輕音樂", "輕音樂", "Light Music"],
+            ["wind", "吹奏乐", "吹奏樂", "吹奏樂", "Wind Band Music"],
+            ["instrumental-performance", "器乐独奏・合奏", "器樂獨奏・合奏", "器樂獨奏・合奏", "Instrumental Performances"],
+            ["opera", "西洋歌剧", "西洋歌劇", "西洋歌劇", "Western Opera"]
+        ]
+    },
+
+    {
+        id: "traditional",
+        name: ["传统音乐", "傳統音樂", "傳統音樂", "Traditional Music"],
+        children: [
+            ["gagaku", "雅乐", "雅樂", "雅樂", "Gagaku"],
+            ["zither", "筝曲・古筝", "箏曲・古箏", "箏曲・古箏", "Koto & Guzheng"],
+            ["shamisen", "三味线音乐", "三味線音樂", "三味線音樂", "Shamisen Music"],
+            ["biwa", "琵琶", "琵琶", "琵琶", "Biwa & Pipa"],
+            ["shakuhachi", "尺八", "尺八", "尺八", "Shakuhachi"],
+            ["new-japanese", "新日本音乐", "新日本音樂", "新日本音樂", "New Japanese Music"],
+            ["regional-chinese", "中国地方音乐", "中國地方音樂", "中國地方音樂", "Regional Chinese Music"]
+        ]
+    },
+
+    {
+        id: "performing-arts",
+        name: ["戏曲・曲艺", "戲曲・曲藝", "戲曲・曲藝", "Traditional Theatre & Performing Arts"],
+        children: [
+            ["chinese-opera", "中国戏曲", "中國戲曲", "中國戲曲", "Chinese Opera"],
+            ["dagu", "大鼓", "大鼓", "大鼓", "Dagu"],
+            ["danxian", "单弦", "單弦", "單弦", "Danxian"],
+            ["pingshu", "评书・评词", "評書・評詞", "評書・評詞", "Chinese Storytelling"],
+            ["kuaishu", "快书", "快書", "快書", "Kuaishu"],
+            ["xiangsheng", "相声", "相聲", "相聲", "Xiangsheng"],
+            ["rokyoku", "浪曲・浪花节", "浪曲・浪花節", "浪曲・浪花節", "Rokyoku"],
+            ["rakugo", "落语", "落語", "落語", "Rakugo"],
+            ["kodan", "讲谈", "講談", "講談", "Kodan"],
+            ["comedy", "漫才・漫谈", "漫才・漫談", "漫才・漫談", "Manzai & Comic Monologues"]
+        ]
+    },
+
+    {
+        id: "drama",
+        name: ["戏剧・广播剧", "戲劇・廣播劇", "演劇・放送劇", "Drama & Radio Drama"],
+        children: [
+            ["radio-drama", "广播剧", "廣播劇", "放送劇", "Radio Drama"],
+            ["spoken-drama", "话剧", "話劇", "話劇", "Spoken Drama"],
+            ["children-drama", "儿童剧", "兒童劇", "兒童劇", "Children's Drama"]
+        ]
+    },
+
+    {
+        id: "literature",
+        name: ["文学・朗诵", "文學・朗誦", "文學・朗誦", "Literature & Recitation"],
+        children: [
+            ["radio-novel", "广播小说", "廣播小說", "ラヂオ小説", "Radio Fiction"],
+            ["story", "故事・物语", "故事・物語", "物語", "Narrative & Storytelling"],
+            ["shigin", "诗吟", "詩吟", "詩吟", "Shigin"],
+            ["poetry", "诗歌朗诵", "詩歌朗誦", "詩歌朗誦", "Poetry Recitation"]
+        ]
+    },
+
+    {
+        id: "general",
+        name: ["综合广播节目", "綜合廣播節目", "綜合放送番組", "General Radio Programmes"],
+        children: [
+            ["appreciation", "音乐鉴赏", "音樂鑑賞", "音樂鑑賞", "Music Appreciation"],
+            ["music-report", "音乐报道", "音樂報導", "音樂報道", "Music Reports"],
+            ["radio-scenes", "广播风景", "廣播風景", "ラヂオ風景", "Radio Scenes"],
+            ["entertainment", "演艺节目", "演藝節目", "演藝番組", "Entertainment"],
+            ["children", "儿童节目", "兒童節目", "兒童番組", "Children's Programmes"],
+            ["miscellaneous", "其他节目", "其他節目", "其他番組", "Other Programmes"]
+        ]
+    }
+
+];
+
+const categoryLanguageIndex = {
+    sc: 0,
+    tc: 1,
+    jp: 2,
+    en: 3
+};
+
+function renderCategoryMenu(lang) {
+
+    const index = categoryLanguageIndex[lang] ?? 1;
+
+    const container = document.getElementById("category-menu");
+
+    if (!container) return;
+
+    const opened = Array.from(
+        container.querySelectorAll(".submenu.open")
+    ).map(item => item.dataset.group);
+
+    container.innerHTML = soundCategories.map(category => `
+
+        <button onclick="toggleMenu(this)">
+            <span>${category.name[index]}</span>
+            <span class="arrow">${opened.includes(category.id) ? "▾" : "▸"}</span>
+        </button>
+
+        <div class="submenu ${opened.includes(category.id) ? "open" : ""}"
+             data-group="${category.id}">
+
+            ${category.children.map(child => `
+                <button
+                    data-category="${child[0]}"
+                    onclick="showCategory(this)">
+                    ${child[index + 1]}
+                </button>
+            `).join("")}
+
+        </div>
+
+    `).join("");
+}
+
+let activeSoundCategory = null;
+
+function showCategory(button) {
+
+    activeSoundCategory = button.dataset.category;
+
+    document.querySelectorAll(".sidebar button").forEach(item => {
+        item.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    document.getElementById("source-title").textContent =
+        button.textContent.trim();
+
+    document.getElementById("source-content").innerHTML =
+        renderCategoryContents(activeSoundCategory, currentLanguage);
+}
+
+function renderCategoryContents(categoryId, lang) {
+
+    if (typeof soundRecords === "undefined") {
+        return "";
+    }
+
+    const records = soundRecords.filter(record =>
+        record.categories.includes(categoryId)
+    );
+
+    return records.map(record => `
+
+        <div class="category-record">
+
+            <p class="record-title">
+                ${record.link
+                    ? `<a href="${record.link}">${record.title}</a>`
+                    : record.title}
+            </p>
+
+            <p class="record-meta">
+                ${record.date} ·
+                ${record.channel === 1 ? "第一放送" : "第二放送"} ·
+                ${record.type}
+            </p>
+
+            <p class="record-source">
+                ${record.source}
+            </p>
+
+        </div>
+
+    `).join("");
+}
