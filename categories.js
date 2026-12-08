@@ -177,14 +177,15 @@ function renderCategoryContents(categoryId, lang) {
     
         <div class="category-record">
 
-            <p class="record-title">
-               <button
-                   type="button"
-                   style="background:none; border:none; padding:0; font:inherit; color:inherit; cursor:pointer; text-align:left;"
-                   onclick="showRecordDetail(${soundRecords.indexOf(record)})">
-                   ${record.title}
-               </button>
-            </p>
+           <button
+               type="button"
+               class="record-title ${hasRecordDetails(record) ? 'record-complete' : 'record-incomplete'}"
+               onclick="showRecordDetail(${soundRecords.indexOf(record)})">
+
+               <span>${record.title}</span>
+               <span class="record-arrow">›</span>
+
+            </button>
 
             <p class="record-meta">
                 ${record.date} ·
@@ -256,4 +257,21 @@ function backToCategory() {
     if (button) {
         showCategory(button);
     }
+}
+
+function hasRecordDetails(record) {
+
+    return Boolean(
+        record.lyrics?.trim() ||
+        record.youtube?.trim() ||
+        record.audio?.trim() ||
+        record.link?.trim() ||
+        record.analysis?.trim() ||
+        record.lyricist?.trim() ||
+        record.composer?.trim() ||
+        record.singer?.trim() ||
+        record.performer?.trim() ||
+        record.images?.length
+    );
+
 }
