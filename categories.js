@@ -234,17 +234,8 @@ function showRecordDetail(recordIndex) {
             <p>Under construction.</p>
 
             <h3>音源資料</h3>
-            ${record.audio
-                ? `<audio controls preload="none"
-                    style="width:100%; max-width:650px;">
-                    <source src="${record.audio}">
-                    Your browser does not support audio playback.
-                    </audio>`
-                 : `<p style="background:#f2f2f2;
-                     color:#999; padding:16px;">
-                     音源未收錄
-                    </p>`
-            }
+            
+            ${renderAudioPlayers(record)}
 
             ${record.link
                 ? `<p><a href="${record.link}"
@@ -368,3 +359,31 @@ function searchArchive(keyword) {
     `;
 
 }
+
+// Custom Audio Player
+
+function audioEscape(value) {
+    return String(value ?? "").replace(
+        /[&<>"']/g,
+        c => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        })[c]
+    );
+}
+
+function renderAudioPlayers(record) {
+    const recordings = Array.isArray(record.audio)
+        ? record.audio
+        : record.audio
+            ? [{ file: record.audio }]
+            : [];
+
+    const tracks = recordings.filter(track => track.file);
+
+    if (!tracks.length) {
+        return `DIL1`;
+    }
