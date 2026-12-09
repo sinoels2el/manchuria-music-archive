@@ -262,7 +262,7 @@ function showRecordDetail(recordIndex) {
 
             <h3>歌詞</h3>
             ${record.lyrics
-              ? `<div class="record-lyrics" style="white-space:pre-wrap; line-height:2; text-align:left;">${audioEscape(record.lyrics.split("\n").map(line=>line.trim()).join("\n").trim())`
+              ? `<div class="record-lyrics" style="white-space:pre-wrap; line-height:2; text-align:left;">${audioEscape(record.lyrics.split("\n").map(line=>line.trim()).join("\n").trim())}</div>`
               : "<p>Under construction.</p>"
             }
 
