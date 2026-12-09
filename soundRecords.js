@@ -769,9 +769,10 @@ const soundRecords = [
            singer:"李香蘭",
            year:"",
            source:"",
-},
+       },
      
-];
+     ];
 
+];
 
     
