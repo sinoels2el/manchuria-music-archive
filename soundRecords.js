@@ -53,7 +53,7 @@ const soundRecords = [
      categories: ["choral", "national"], 
      source: "", 
      link: "",
-     lyric:`わが大君に　召されたる
+     lyrics:`わが大君に　召されたる
      生命光栄ある　朝ぼらけ
      讃えて送る　一億の
      歓呼は高く　天を衝く
