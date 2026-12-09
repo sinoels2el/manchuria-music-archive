@@ -139,7 +139,7 @@ let activeSoundCategory = null;
 function showCategory(button) {
 
     activeSearchQuery=null;
-    document.getElemrntById("archive-search-input").value="";
+    document.getElementById("archive-search-input").value="";
 
     activeSoundCategory = button.dataset.category;
 
