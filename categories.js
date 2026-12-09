@@ -405,14 +405,43 @@ function renderAudioPlayers(record) {
             ? [{ file: record.audio }]
             : [];
 
-    const tracks = recordings.filter(track => track.file);
+    const tracks = recordings.filter(track =>
+        track && (track.file || track.embed || track.youtube)
+    );
 
     if (!tracks.length) {
     if (record.youtube) return "";
         return `<p style="background:#f2f2f2;color:#999;padding:16px;">音源未收錄</p>`;
     }
 
-    return tracks.map(track => `
+    return tracks.map(track => (track.embed || track.youtube) ? `
+        <div class="archive-player">
+
+            <p class="player-title">
+                ${audioEscape(track.title || record.title)}
+            </p>
+
+            <p class="player-meta">
+                ${audioEscape(
+                    [track.language, track.singer, track.year]
+                    .filter(Boolean).join(" · ")
+                )}
+            </p>
+
+            <iframe
+                src="${audioEscape(track.embed || track.youtube)}"
+                title="${audioEscape(track.title || record.title)}"
+                style="width:100%;aspect-ratio:16/9;border:none;"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <p class="player-source">
+                ${audioEscape(track.source || "")}
+            </p>
+
+        </div>
+     ` : `
         <div class="archive-player">
 
             <audio preload="metadata"
@@ -435,11 +464,11 @@ function renderAudioPlayers(record) {
 
                 <div class="player-info">
                     <p class="player-title">
-                        ${audioEscape(record.title)}
+                        ${audioEscape(track.title||record.title)}
                     </p>
                     <p class="player-meta">
                         ${audioEscape(
-                            [track.singer, track.year]
+                            [track language,track.singer, track.year]
                             .filter(Boolean).join(" · ")
                         )}
                     </p>
