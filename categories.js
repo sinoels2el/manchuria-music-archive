@@ -234,9 +234,26 @@ function showRecordDetail(recordIndex) {
             <p>Under construction.</p>
 
             <h3>音源資料</h3>
+            ${record.audio
+                ? `<audio controls preload="none"
+                    style="width:100%; max-width:650px;">
+                    <source src="${record.audio}">
+                    Your browser does not support audio playback.
+                    </audio>`
+                 : `<p style="background:#f2f2f2;
+                     color:#999; padding:16px;">
+                     音源未收錄
+                    </p>`
+            }
+
             ${record.link
-                ? `<p><a href="${record.link}" target="_blank" rel="noopener noreferrer">音源連結</a></p>`
-                : "<p>Under construction.</p>"}
+                ? `<p><a href="${record.link}"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    外部音源連結
+                    </a></p>`
+                : ""
+            }
 
             <h3>歌詞</h3>
             <p>Under construction.</p>
