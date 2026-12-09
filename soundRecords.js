@@ -99,6 +99,7 @@ const soundRecords = [
      youtubeYear:"昭和十四年·康德六年（1939年）",
      youtubeSource:"youtube",
      youtubeNotes:"",
+    },
 
     {title: "流浪の民", date: "1940-03-02", channel: 1, type: "混声合唱", categories: ["choral"], source: "", link: ""},
 
