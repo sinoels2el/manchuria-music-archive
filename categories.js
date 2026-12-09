@@ -362,6 +362,9 @@ function searchArchive(keyword) {
 
 // Custom Audio Player
 
+
+// Custom Audio Player
+
 function audioEscape(value) {
     return String(value ?? "").replace(
         /[&<>"']/g,
@@ -385,6 +388,152 @@ function renderAudioPlayers(record) {
     const tracks = recordings.filter(track => track.file);
 
     if (!tracks.length) {
-        return `DIL1`;
+        return `<p style="background:#f2f2f2;color:#999;padding:16px;">音源未收錄</p>`;
     }
+
+    return tracks.map(track => `
+        <div class="archive-player">
+
+            <audio preload="metadata"
+                src="${audioEscape(track.file)}"
+                ontimeupdate="updateArchivePlayer(this)"
+                onloadedmetadata="updateArchivePlayer(this)"
+                onplay="syncArchivePlayer(this)"
+                onpause="syncArchivePlayer(this)"
+                onended="syncArchivePlayer(this)"
+                onerror="archiveAudioError(this)">
+            </audio>
+
+            <div class="player-top">
+                <button type="button"
+                    class="player-play"
+                    aria-label="播放"
+                    onclick="toggleArchivePlayer(this)">
+                    ▶
+                </button>
+
+                <div class="player-info">
+                    <p class="player-title">
+                        ${audioEscape(record.title)}
+                    </p>
+                    <p class="player-meta">
+                        ${audioEscape(
+                            [track.singer, track.year]
+                            .filter(Boolean).join(" · ")
+                        )}
+                    </p>
+                </div>
+
+                <input type="range"
+                    class="player-volume"
+                    aria-label="音量"
+                    min="0" max="1"
+                    step="0.05" value="1"
+                    oninput="volumeArchivePlayer(this)">
+            </div>
+
+            <input type="range"
+                class="player-progress"
+                aria-label="播放進度"
+                min="0" max="1000" value="0"
+                oninput="seekArchivePlayer(this)">
+
+            <div class="player-time">
+                <span class="player-current">00:00</span>
+                <span class="player-duration">--:--</span>
+            </div>
+
+            <p class="player-source">
+                ${audioEscape(track.source || "")}
+            </p>
+
+            <p class="player-error"
+                role="status"
+                style="font-size:12px;color:#999;">
+            </p>
+        </div>
+    `).join("");
+}
+
+function toggleArchivePlayer(button) {
+    const player = button.closest(".archive-player");
+    const audio = player.querySelector("audio");
+
+    if (audio.paused) {
+        document.querySelectorAll(".archive-player audio")
+            .forEach(other => {
+                if (other !== audio) other.pause();
+            });
+
+        audio.play().catch(() => {
+            archiveAudioError(audio);
+        });
+    } else {
+        audio.pause();
+    }
+}
+
+function syncArchivePlayer(audio) {
+    const player = audio.closest(".archive-player");
+    const button = player.querySelector(".player-play");
+
+    button.textContent = audio.paused ? "▶" : "Ⅱ";
+    button.setAttribute(
+        "aria-label",
+        audio.paused ? "播放" : "暫停"
+    );
+
+    if (!audio.paused) {
+        player.querySelector(".player-error").textContent = "";
+    }
+}
+
+function formatArchiveTime(seconds) {
+    if (!Number.isFinite(seconds)) return "--:--";
+
+    const minutes = Math.floor(seconds / 60);
+    const secs = Math.floor(seconds % 60);
+
+    return String(minutes).padStart(2, "0")
+        + ":"
+        + String(secs).padStart(2, "0");
+}
+
+function updateArchivePlayer(audio) {
+    const player = audio.closest(".archive-player");
+
+    player.querySelector(".player-current").textContent =
+        formatArchiveTime(audio.currentTime);
+
+    player.querySelector(".player-duration").textContent =
+        formatArchiveTime(audio.duration);
+
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        player.querySelector(".player-progress").value =
+            audio.currentTime / audio.duration * 1000;
+    }
+}
+
+function seekArchivePlayer(input) {
+    const audio = input.closest(".archive-player")
+        .querySelector("audio");
+
+    if (Number.isFinite(audio.duration)) {
+        audio.currentTime =
+            Number(input.value) / 1000 * audio.duration;
+    }
+}
+
+function volumeArchivePlayer(input) {
+    const audio = input.closest(".archive-player")
+        .querySelector("audio");
+
+    audio.volume = Number(input.value);
+}
+
+function archiveAudioError(audio) {
+    const player = audio.closest(".archive-player");
+
+    player.querySelector(".player-error").textContent =
+        "音源無法播放，請確認檔案或連結。";
 }
