@@ -236,6 +236,20 @@ function showRecordDetail(recordIndex) {
             <h3>音源資料</h3>
             
             ${renderAudioPlayers(record)}
+            
+            ${record.youtube ? `
+                <iframe
+                    src="${record.youtube}"
+                    width="100%"
+                    height="315"
+                    style="max-width:650px; border:1px solid #ccc;"
+                    title="音源資料"
+                    loading="lazy"
+                    allow="autoplay; encrypted-media; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+`            : ""}
+
 
             ${record.link
                 ? `<p><a href="${record.link}"
