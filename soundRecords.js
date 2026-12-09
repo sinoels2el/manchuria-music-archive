@@ -42,9 +42,21 @@ const soundRecords = [
 
     // 1940年3月2日・第一放送
 
-    {title: "美しきベルトの娘（ビゼー）", date: "1940-03-02", channel: 1, type: "管弦楽", categories: ["orchestral"], source: "", link: ""},
+    {title: "美しきベルトの娘（ビゼー）", 
+     date: "1940-03-02", 
+     channel: 1, 
+     type: "管弦楽", 
+     categories: ["orchestral"], 
+     source: "", 
+     link: ""},
 
-    {title: "奉祝国民紀元二六〇〇年（奉天リーダーカルテット）", date: "1940-03-02", channel: 1, type: "混声合唱", categories: ["choral"], source: "", link: ""},
+    {title: "奉祝国民紀元二六〇〇年（奉天リーダーカルテット）", 
+     date: "1940-03-02", 
+     channel: 1, 
+     type: "混声合唱", 
+     categories: ["choral"], 
+     source: "", 
+     link: ""},
 
     {title: "出征 兵士を送る歌", 
      date: "1940-03-02", 
@@ -101,9 +113,21 @@ const soundRecords = [
      youtubeNotes:"",
     },
 
-    {title: "流浪の民", date: "1940-03-02", channel: 1, type: "混声合唱", categories: ["choral"], source: "", link: ""},
+    {title: "流浪の民", 
+     date: "1940-03-02", 
+     channel: 1, 
+     type: "混声合唱", 
+     categories: ["choral"], 
+     source: "", 
+     link: ""},
 
-    {title: "歌行脚・東海道の巻", date: "1940-03-02", channel: 1, type: "歌謡組曲", categories: ["song-suite"], source: "", link: ""},
+    {title: "歌行脚・東海道の巻", 
+     date: "1940-03-02", 
+     channel: 1, 
+     type: "歌謡組曲", 
+     categories: ["song-suite"], 
+     source: "", 
+     link: ""},
 
     {title: "新門と小鉄", date: "1940-03-02", channel: 1, type: "立体講釈", categories: ["kodan"], source: "", link: ""},
 
@@ -219,17 +243,56 @@ const soundRecords = [
 
     // 1941年2月26日・第一放送
 
-    {title: "南の誘惑", date: "1941-02-26", channel: 1, type: "軽音楽", categories: ["light"], notes: "など", source: "", link: ""},
+    {title: "南の誘惑", 
+     date: "1941-02-26", 
+     channel: 1, 
+     type: "軽音楽", 
+     categories: ["light"],
+     notes: "など", 
+     source: "", 
+     link: ""},
 
-    {title: "開拓花嫁の歌", date: "1941-02-26", channel: 1, type: "歌謡曲", categories: ["popular"], notes: "など", source: "", link: ""},
+    {title: "開拓花嫁の歌", 
+     date: "1941-02-26", 
+     channel: 1,
+     type: "歌謡曲", 
+     categories: ["popular"], 
+     notes: "など", 
+     source: "",
+     link: ""},
 
-    {title: "田園", date: "1941-02-26", channel: 1, type: "音楽鑑賞", categories: ["appreciation", "orchestral"], composer: "ベートーベン", source: "", link: ""},
+    {title: "田園", 
+     date: "1941-02-26", 
+     channel: 1, 
+     type: "音楽鑑賞", 
+     categories: ["appreciation", "orchestral"],
+     composer: "ベートーベン", 
+     source: "", 
+     link: ""},
 
-    {title: "われらのうた", date: "1941-02-26", channel: 1, type: "演芸", categories: ["entertainment"], source: "", link: ""},
+    {title: "われらのうた",
+     date: "1941-02-26", 
+     channel: 1, 
+     type: "演芸", 
+     categories: ["entertainment"],
+     source: "", 
+     link: ""},
 
-    {title: "女中切符制", date: "1941-02-26", channel: 1, type: "漫才", categories: ["comedy"], source: "", link: ""},
+    {title: "女中切符制", 
+     date: "1941-02-26", 
+     channel: 1, 
+     type: "漫才", 
+     categories: ["comedy"], 
+     source: "",
+     link: ""},
 
-    {title: "流れにそいて", date: "1941-02-26", channel: 1, type: "ラヂオドラマ", categories: ["radio-drama"], source: "", link: ""},
+    {title: "流れにそいて", 
+     date: "1941-02-26", 
+     channel: 1, 
+     type: "ラヂオドラマ", 
+     categories: ["radio-drama"], 
+     source: "", 
+     link: ""},
 
     {title: "懐かしの歌声", 
      date: "1941-02-26", 
@@ -309,26 +372,83 @@ const soundRecords = [
 
     // 1941年3月1日・第一放送
 
-    {title: "歌え興亜", date: "1941-03-01", channel: 1, type: "朝の音楽", categories: ["miscellaneous"], source: "", link: ""},
+    {title: "歌え興亜", 
+     date: "1941-03-01", 
+     channel: 1, 
+     type: "朝の音楽", 
+     categories: ["miscellaneous"], 
+     source: "",
+     link: ""},
 
-    {title: "慶祝調", date: "1941-03-01", channel: 1, type: "新日本音楽", categories: ["new-japanese"], source: "", link: ""},
+    {title: "慶祝調", 
+     date: "1941-03-01", 
+     channel: 1, 
+     type: "新日本音楽",
+     categories: ["new-japanese"], 
+     source: "", 
+     link: ""},
 
-    {title: "蘭花の讃", date: "1941-03-01", channel: 1, type: "建国叙詩", categories: ["story"], source: "", link: ""},
+    {title: "蘭花の讃",
+     date: "1941-03-01",
+     channel: 1,
+     type: "建国叙詩", 
+     categories: ["story"], 
+     source: "", 
+     link: ""},
 
-    {title: "讃満洲建国", date: "1941-03-01", channel: 1, type: "建国詞朗詠", categories: ["story"], source: "", link: ""},
+    {title: "讃満洲建国",
+     date: "1941-03-01", 
+     channel: 1,
+     type: "建国詞朗詠",
+     categories: ["story"], 
+     source: "",
+     link: ""},
 
 
     // 1941年3月2日・第一放送
 
-    {title: "歌の競演", date: "1941-03-02", channel: 1, type: "歌語曲", categories: ["popular"], notes: "原転記の番組種別を保持", source: "", link: ""},
+    {title: "歌の競演", 
+     date: "1941-03-02", 
+     channel: 1, 
+     type: "歌語曲", 
+     categories: ["appreciation"], 
+     notes: "原転記の番組種別を保持", 
+     source: "", 
+     link: ""},
 
-    {title: "始末の極意", date: "1941-03-02", channel: 1, type: "落語", categories: ["rakugo"], performer: "立川談志", source: "", link: ""},
+    {title: "始末の極意", 
+     date: "1941-03-02", 
+     channel: 1, 
+     type: "落語", 
+     categories: ["rakugo"], 
+     performer: "立川談志", 
+     source: "", 
+     link: ""},
 
-    {title: "北極光", date: "1941-03-02", channel: 1, type: "劇", categories: ["miscellaneous"], source: "", link: ""},
+    {title: "北極光", 
+     date: "1941-03-02", 
+     channel: 1, 
+     type: "劇", 
+     categories: ["miscellaneous"],
+     source: "", 
+     link: ""},
 
-    {title: "名作の新体制版", date: "1941-03-02", channel: 1, type: "漫談", categories: ["comedy"], source: "", link: ""},
+    {title: "名作の新体制版", 
+     date: "1941-03-02", 
+     channel: 1, 
+     type: "漫談", 
+     categories: ["comedy"], 
+     source: "", 
+     link: ""},
 
-    {title: "幻想交響曲", date: "1941-03-02", channel: 1, type: "音楽鑑貸", categories: ["appreciation", "orchestral"], composer: "ベルリオーズ", source: "", link: ""},
+    {title: "幻想交響曲", 
+     date: "1941-03-02", 
+     channel: 1, 
+     type: "音楽鑑貸", 
+     categories: ["appreciation", "orchestral"], 
+     composer: "ベルリオーズ", 
+     source: "", 
+     link: ""},
 
     // 他5編
 
@@ -552,12 +672,67 @@ const soundRecords = [
 
     // 1942年3月3日・第二放送
 
-    {title: "祝典曲", date: "1942-03-03", channel: 2, type: "ハルピン交響楽", categories: ["orchestral"], source: "", link: ""},
+    {title: "祝典曲", date: "1942-03-03", 
+     channel: 2, 
+     type: "ハルピン交響楽", 
+     categories: ["orchestral"], 
+     source: "", 
+     link: ""},
 
-    {title: "满州賛歌", date: "1942-03-03", channel: 2, type: "交響曲", categories: ["orchestral"], source: "", link: ""},
+    {title: "满州賛歌", 
+     date: "1942-03-03", 
+     channel: 2, 
+     type: "交響曲", 
+     categories: ["orchestral"], 
+     source: "", 
+     link: ""},
 
 
     // 1942年3月4日・第二放送
     // 記載なし
+
+
+    // ========================================
+    // 個別収集資料・放送記録未確認
+    // ========================================
+
+    {title: "満洲娘",
+     date: "",
+     channel: null,
+     type: "流行歌",
+     categories: ["popular"],
+     source: "",
+     link: "",
+     evidenceStatus: "unverified",
+     notes: "放送記録未確認",
+     lyrics: `私十六　満州娘
+     春よ三月　雪解けに
+     迎春花が　咲いたなら
+     お嫁に行きます　隣村
+     王さん　待ってゝ　顶戴ネ
+
+     銅鑼や太鼓に　送られながら
+     花の馬車に　揺られてく
+     恥かしいやら　嬉しいやら
+     お嫁に行く日の　梦ばかり
+     王さん　待ってゝ　顶戴ネ
+
+     雪よ氷よ　冷たい風は
+     北のロシアで　吹けば良い
+     晴衣も母と　縫うて待つ
+     満州の春よ　飛んで来い
+     王さん　待ってゝ　顶戴ネ`,
+     audio:[
+       {
+           file:"滿洲娘-服部富子.mp3",
+           singer:"服部富子",
+           year:"昭和十三年·康德五年（1938年）",
+           source:"",
+       },
+    ]   
+},
      
 ];
+
+
+    
