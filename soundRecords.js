@@ -46,7 +46,59 @@ const soundRecords = [
 
     {title: "奉祝国民紀元二六〇〇年（奉天リーダーカルテット）", date: "1940-03-02", channel: 1, type: "混声合唱", categories: ["choral"], source: "", link: ""},
 
-    {title: "出征 兵士を送る歌", date: "1940-03-02", channel: 1, type: "二重唱", categories: ["choral", "national"], source: "", link: ""},
+    {title: "出征 兵士を送る歌", 
+     date: "1940-03-02", 
+     channel: 1, 
+     type: "二重唱", 
+     categories: ["choral", "national"], 
+     source: "", 
+     link: "",
+     lyric:`わが大君に　召されたる
+     生命光栄ある　朝ぼらけ
+     讃えて送る　一億の
+     歓呼は高く　天を衝く
+     いさ征け　つわもの
+     日本男児！
+     
+     華と咲く身の　感激を
+     戎衣の胸に　引き緊めて
+     正義の軍　征くところ
+     たれか阻まん　その歩武を
+     いざ征け　つわもの
+     日本男児！
+     
+     かがやく御旗　先立て
+     越ゆる勝利の　幾山河
+     無敵日本の　武勲を
+     世界に示す　ときぞ今
+     いざ征け　つわもの
+     日本男児！
+     
+     守る銃後に　憂なし
+     大和魂　ゆるぎなき
+     國のかために　人の和に
+     大磐石の　この備え
+     いざ征け　つわもの
+     日本男児！
+     
+     ああ万世の　大君に
+     水漬き草むす　忠烈の
+     誓致さん　秋至る
+     勇ましいかな　この首途
+     いざ征け　つわもの
+     日本男児！
+     
+     父祖の血汐に　色映ゆる
+     国の誉れの　日の丸を
+     世紀の空に　燦然と
+     揚げて築けや　新亜細亞
+     いざ征け　つわもの
+     日本男児！`,
+     youtube:"https://www.youtube.com/embed/Yf0V00kkuEU",
+     youtubeSinger:"林伊佐緒",
+     youtubeYear:"昭和十四年·康德六年（1939年）",
+     youtubeSource:"youtube",
+     youtubeNotes:"",
 
     {title: "流浪の民", date: "1940-03-02", channel: 1, type: "混声合唱", categories: ["choral"], source: "", link: ""},
 
