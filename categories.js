@@ -282,7 +282,7 @@ function hasRecordDetails(record) {
         (Array.isArray(record.audio)
          ? record.audio.some(track =>
              track?.file?.trim())
-         : Boolean(record.audio?.trim()))
+         : Boolean(record.audio?.trim()))||
         record.link?.trim() ||
         record.analysis?.trim() ||
         record.images?.length
