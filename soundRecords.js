@@ -164,7 +164,23 @@ const soundRecords = [
 
     {title: "流れにそいて", date: "1941-02-26", channel: 1, type: "ラヂオドラマ", categories: ["radio-drama"], source: "", link: ""},
 
-    {title: "懐かしの歌声", date: "1941-02-26", channel: 1, type: "歌謡曲", categories: ["popular"], notes: "など", source: "", link: ""},
+    {title: "懐かしの歌声", 
+     date: "1941-02-26", 
+     channel: 1, 
+     type: "歌謡曲", 
+     categories: ["popular"], 
+     notes: "など", 
+     source: "", 
+     link: "",
+     audio:[
+       {
+           file:"なつかしの歌声 - 藤山一郎.mp3",
+           signer:"藤山一郎·二葉あき子",
+           year:"昭和十五年·康德七年（1940年）",
+           source:""
+       }
+    ]
+    }
 
     // 他1編
 
