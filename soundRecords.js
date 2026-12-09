@@ -696,7 +696,7 @@ const soundRecords = [
     // 個別収集資料・放送記録未確認
     // ========================================
 
-    {title: "満洲娘",
+    {title: "滿洲娘",
      date: "1938年12月",
      channel: "null",
      type: "流行歌",
@@ -705,7 +705,7 @@ const soundRecords = [
      link: "",
      evidenceStatus: "unverified",
      notes: "放送記録未確認",
-     lyrics: `私十六　満州娘
+     lyrics: `私十六　滿州娘
      春よ三月　雪解けに
      迎春花が　咲いたなら
      お嫁に行きます　隣村
