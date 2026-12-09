@@ -97,7 +97,12 @@ const soundRecords = [
      categories: ["popular"], 
      source: "", 
      link: "",
-     youtube: "https://www.youtube.com/embed/amM6n5CC608"",
+     youtube: "https://www.youtube.com/embed/amM6n5CC608",
+     youtubeSinger: "龔秋霞·黃昏",
+     youtubeYear:"昭和七年·大同元年（1932）",
+     youtubeSource:"youtube",
+     youtubeNotes:"",
+     
    },
 
 
