@@ -405,6 +405,7 @@ function renderAudioPlayers(record) {
     const tracks = recordings.filter(track => track.file);
 
     if (!tracks.length) {
+    if (record.youtube) return "";
         return `<p style="background:#f2f2f2;color:#999;padding:16px;">音源未收錄</p>`;
     }
 
