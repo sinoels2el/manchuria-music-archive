@@ -261,7 +261,14 @@ function showRecordDetail(recordIndex) {
             }
 
             <h3>歌詞</h3>
-            <p>Under construction.</p>
+            ${record.lyrics
+              ? `<div class="record-lyrics"
+              style="white-space:pre-wrap; line-height:2;">
+              ${audioEscape(record.lyrics)}
+              </div>`
+              : "<p>Under construction.</p>"
+            }
+
 
             <h3>史料來源</h3>
             <p>${record.source || "Under construction."}</p>
