@@ -186,7 +186,8 @@ const soundRecords = [
      notes: "など", 
      source: "", 
      link: "",
-     lyrics: `銀座の街  きょうも暮れて
+     lyrics: 
+    `銀座の街  きょうも暮れて
      赤き灯燃ゆ  恋し東京  恋し東京
      あの窓  あの小道  やさしの柳
      あこがれは悲しき乙女の涙
