@@ -468,7 +468,7 @@ function renderAudioPlayers(record) {
                     </p>
                     <p class="player-meta">
                         ${audioEscape(
-                            [track language,track.singer, track.year]
+                            [track.language,track.singer, track.year]
                             .filter(Boolean).join(" · ")
                         )}
                     </p>
