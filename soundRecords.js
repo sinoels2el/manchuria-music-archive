@@ -750,7 +750,9 @@ const soundRecords = [
              吹到北國的天邊去
              美麗的婚服已做好
              滿洲的春天快來呀
-             親愛的郎君等著吧`,       
+             親愛的郎君等著吧`,  
+          },
+     ],
      audio:[
        {
            title:"日本語版",
@@ -759,7 +761,8 @@ const soundRecords = [
            singer:"服部富子",
            year:"昭和十三年·康德五年（1938年）",
            source:"",
-     
+       },
+       {
            title:"中國語版",
            language:"中國語",
            youtube:"https://player.bilibili.com/player.html?bvid=BV1UhyxBAErb&autoplay=0",
@@ -769,6 +772,6 @@ const soundRecords = [
        },
      ],
   },
-]
+];
 
     
