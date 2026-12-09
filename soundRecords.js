@@ -175,7 +175,7 @@ const soundRecords = [
      audio:[
        {
            file:"なつかしの歌声-藤山一郎.mp3",
-           signer:"藤山一郎·二葉あき子",
+           singer:"藤山一郎·二葉あき子",
            year:"昭和十五年·康德七年（1940年）",
            source:"",
        },
