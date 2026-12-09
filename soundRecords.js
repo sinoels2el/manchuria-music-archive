@@ -759,10 +759,7 @@ const soundRecords = [
            singer:"服部富子",
            year:"昭和十三年·康德五年（1938年）",
            source:"",
-       },
-    ],  
-     audio:[
-       {
+     
            title:"中國語版",
            language:"中國語",
            youtube:"https://player.bilibili.com/player.html?bvid=BV1UhyxBAErb&autoplay=0",
@@ -770,9 +767,8 @@ const soundRecords = [
            year:"",
            source:"",
        },
-     
-     ];
-
+     ],
+  },
 ];
 
     
