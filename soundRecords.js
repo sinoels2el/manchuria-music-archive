@@ -698,7 +698,7 @@ const soundRecords = [
 
     {title: "滿洲娘",
      date: "1938年12月",
-     channel: "null",
+     channel: "",
      type: "流行歌",
      categories: ["popular"],
      source: "",
