@@ -769,6 +769,6 @@ const soundRecords = [
        },
      ],
   },
-];
+]
 
     
