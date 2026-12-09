@@ -90,7 +90,16 @@ const soundRecords = [
 
     {title: "包公案", date: "1940-02-27", channel: 2, type: "河間太鼓", categories: ["dagu"], performer: "姜蘭芳外一名", source: "", link: ""},
 
-    {title: "告別巴黎", date: "1940-02-27", channel: 2, type: "歌曲", categories: ["popular"], source: "", link: ""},
+    {title: "告別巴黎", 
+     date: "1940-02-27",
+     channel: 2, 
+     type: "歌曲", 
+     categories: ["popular"], 
+     source: "", 
+     link: "",
+     youtube: "https://www.youtube.com/embed/amM6n5CC608"",
+   },
+
 
     {title: "满開", date: "1940-02-27", channel: 2, type: "歌曲", categories: ["popular"], notes: "外4曲", source: "", link: ""},
 
