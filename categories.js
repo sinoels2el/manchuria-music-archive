@@ -292,19 +292,25 @@ function backToCategory() {
 }
 
 function hasRecordDetails(record) {
-
     return Boolean(
-        record.lyrics?.trim() ||
-        record.youtube?.trim() ||
+        (Array.isArray(record.lyrics)
+            ? record.lyrics.some(item =>
+                typeof item?.text === "string" &&
+                item.text.trim())
+            : Boolean(record.lyrics?.trim())) ||
+
         (Array.isArray(record.audio)
-         ? record.audio.some(track =>
-             track?.file?.trim())
-         : Boolean(record.audio?.trim()))||
+            ? record.audio.some(track =>
+                track?.file ||
+                track?.embed ||
+                track?.youtube)
+            : Boolean(record.audio?.trim())) ||
+
+        record.youtube?.trim() ||
         record.link?.trim() ||
         record.analysis?.trim() ||
         record.images?.length
     );
-
 }
 
 let activeSearchQuery=null;
