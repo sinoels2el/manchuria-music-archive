@@ -38,7 +38,7 @@ const soundRecords = [
      我も歌いぬ　この歌を`,
      audio:[
        {
-           file:"肩を並べて-藤山一郎.mp3",
+           file:"kata-wo-narabete-fujiyama-ichiro.mp3",
            singer:"藤山一郎·松原操",
            year:"大概昭和十四-十五年間，具體待考",
            source:"",
