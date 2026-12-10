@@ -262,7 +262,7 @@ function showRecordDetail(recordIndex) {
 
             <h3>歌詞</h3>
             
-            ${renderLysics(record)}
+            ${renderLyrics(record)}
 
             <h3>史料來源</h3>
             <p>${record.source || "Under construction."}</p>
