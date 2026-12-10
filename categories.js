@@ -261,10 +261,8 @@ function showRecordDetail(recordIndex) {
             }
 
             <h3>歌詞</h3>
-            ${record.lyrics
-              ? `<div class="record-lyrics" style="white-space:pre-wrap; line-height:2; text-align:left;">${audioEscape(record.lyrics.split("\n").map(line=>line.trim()).join("\n").trim())}</div>`
-              : "<p>Under construction.</p>"
-            }
+            
+            ${renderLysics(record)}
 
             <h3>史料來源</h3>
             <p>${record.source || "Under construction."}</p>
@@ -592,4 +590,97 @@ function archiveAudioError(audio) {
 
     player.querySelector(".player-error").textContent =
         "音源無法播放，請確認檔案或連結。";
+}
+
+function getLyricVersions(record) {
+    if (Array.isArray(record.lyrics)) {
+        return record.lyrics.filter(item =>
+            typeof item?.text === "string" &&
+            item.text.trim()
+        );
+    }
+
+    if (typeof record.lyrics === "string"
+        && record.lyrics.trim()) {
+        return [{ text: record.lyrics }];
+    }
+
+    return [];
+}
+
+function renderLyrics(record) {
+    const versions = getLyricVersions(record);
+
+    if (!versions.length) {
+        return "<p>Under construction.</p>";
+    }
+
+    return `
+        <div class="lyrics-versions">
+
+            ${versions.length > 1 ? `
+                <div style="margin-bottom:20px;">
+                    ${versions.map((item, i) => `
+                        <button
+                            type="button"
+                            onclick="switchLyrics(this, ${i})"
+                            style="font:inherit;
+                            padding:8px 16px;
+                            background:${i === 0 ? "#e8e8e8" : "#fff"};
+                            border:1px solid #ccc;
+                            cursor:pointer;">
+                            ${audioEscape(item.language || item.title || (i + 1))}
+                        </button>
+                    `).join("")}
+                </div>
+            ` : ""}
+
+            ${versions.map((item, i) => `
+                <div class="lyrics-version"
+                    style="display:${i === 0 ? "block" : "none"};">
+
+                    ${item.title ? `
+                        <p>${audioEscape(item.title)}</p>
+                    ` : ""}
+
+                    ${item.lyricist ? `
+                        <p>${audioEscape(item.lyricist)}</p>
+                    ` : ""}
+
+                    <div class="record-lyrics"
+                        style="white-space:pre-wrap;
+                        line-height:2;
+                        text-align:left;">${audioEscape(
+                            item.text.split("\n")
+                            .map(line => line.trim())
+                            .join("\n").trim()
+                        )}</div>
+
+                    ${item.source ? `
+                        <p style="font-size:13px;color:#888;">
+                            ${audioEscape(item.source)}
+                        </p>
+                    ` : ""}
+
+                </div>
+            `).join("")}
+
+        </div>
+    `;
+}
+
+function switchLyrics(button, index) {
+    const container = button.closest(".lyrics-versions");
+
+    container.querySelectorAll(".lyrics-version")
+        .forEach((item, i) => {
+            item.style.display =
+                i === index ? "block" : "none";
+        });
+
+    container.querySelectorAll("button")
+        .forEach(item => {
+            item.style.background =
+                item === button ? "#e8e8e8" : "#fff";
+        });
 }
