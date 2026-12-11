@@ -356,9 +356,38 @@ const soundRecords = [
      categories: ["popular"], 
      notes: "など", 
      source: "",
-     link: ""},
-
-    {title: "田園", 
+     link: "",
+     lyrics: `朝のひかりに　頬そめて
+     炊ぐかまどの　火も匂う
+     新らしい土地　愛の土地
+     夢を見るよに　嫁ぎ來し
+     いとしわが家の　うれしさよ
+     
+     雪はふるとも　凍るとも
+     若い力よ　その腕よ
+     希望の唄に　種子蒔けば
+     やがてほゝえむ　春を待つ
+     曠野の土の　なつかしさ
+     
+     空の青さに　野の広さ
+     遠い畑から　見かえれば
+     白いにわとり　白い山羊
+     雲のながれも　花のよに
+     紅い夕陽の　美しさ
+     
+     今日もたのしく　働いて
+     いつかほのかな　黄昏に
+     何はなけれど　いそいそと
+     ともす夕餉の　膳の上
+     愛のランプの　明るさよ`,
+     youtube:"https://youtu.be/embed/iNl4dw8Fv68?si=RGazy3YiSqMgD9JO",
+     youtubeSinger:"松島詩子",
+     youtubeYear:"昭和十六年·康德八年（1941年）",
+     youtubeSource:"",
+     youtubeNotes:"",
+    },
+         
+     {title: "田園", 
      date: "1941-02-26", 
      channel: 1, 
      type: "音楽鑑賞", 
