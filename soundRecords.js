@@ -261,7 +261,7 @@ const soundRecords = [
      合：滿園春色關不住 惜青春莫辜負華年`,
      audio:[
        {
-           file:"manyuanchunse-langyuxiu/caishaoxu.mp3",
+           file:"manyuanchunse-langyuxiu:caishaoxu.mp3",
            singer:"郎毓秀·蔡紹序",
            year:"昭和十二年·康德四年（1937年）",
            source:"",
