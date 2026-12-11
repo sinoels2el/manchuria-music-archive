@@ -47,12 +47,12 @@ const soundRecords = [
      images:[
          {
              file:"",
-             caption:"簡譜",
+             caption:"",
              source:"",
          },
          {
              file:"",
-             caption:"簡譜",
+             caption:"",
              source:"",
          },
      ],
