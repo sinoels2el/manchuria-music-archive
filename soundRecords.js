@@ -380,7 +380,7 @@ const soundRecords = [
      何はなけれど　いそいそと
      ともす夕餉の　膳の上
      愛のランプの　明るさよ`,
-     youtube:"https://youtu.be/embed/iNl4dw8Fv68?si=RGazy3YiSqMgD9JO",
+     youtube:"https://www.youtube.com/embed/iNl4dw8Fv68",
      youtubeSinger:"松島詩子",
      youtubeYear:"昭和十六年·康德八年（1941年）",
      youtubeSource:"",
