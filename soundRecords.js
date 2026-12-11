@@ -349,7 +349,7 @@ const soundRecords = [
      source: "", 
      link: ""},
 
-    {title: "開拓花嫁の歌", 
+    {title: "開墾花嫁の歌", 
      date: "1941-02-26", 
      channel: 1,
      type: "歌謡曲", 
