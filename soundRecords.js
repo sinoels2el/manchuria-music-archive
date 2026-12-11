@@ -258,7 +258,7 @@ const soundRecords = [
      男：並相肩
      合：卿卿我我永相憐
      合：人生結合多奇幻 萍水相逢一見情牽
-     合：滿園春色關不住 惜青春莫辜負華年
+     合：滿園春色關不住 惜青春莫辜負華年`,
      audio:[
        {
            file:"manyuanchunse-langyuxiu/caishaoxu.mp3",
