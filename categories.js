@@ -230,24 +230,6 @@ function showRecordDetail(recordIndex) {
 
             <hr>
 
-            <h3>相關圖像</h3>
-            ${record.images?.length
-              ? record.images.map(image => `
-                  <div style="margin:16px 0;">
-                      <img src="${image.file}"
-                           alt="${image.caption || ""}"
-                           style="max-width:100%; width:450px; height:auto;">
-                      <p style="font-size:14px; color:#666;">
-                          ${image.caption || ""}
-                      </p>
-                      <p style="font-size:12px; color:#888;">
-                          ${image.source || ""}
-                      </p>
-                  </div>
-              `).join("")
-                : "<p>Under construction.</p>"
-           }
-
             <h3>音源資料</h3>
             
             ${renderAudioPlayers(record)}
@@ -279,6 +261,39 @@ function showRecordDetail(recordIndex) {
             
             ${renderLyrics(record)}
 
+            <h3>相關圖像</h3>
+            
+            ${record.images?.length
+                ? `
+                    <div style="
+                         display:grid;
+                         grid-template-columns:repeat(2,minmax(0,1fr));
+                         gap:20px;
+                         max-width:700px;
+                         align-items:start;
+                         margin:16px 0;
+                    ">
+            ${record.images.map(image => `
+                <div>
+                    <a href="${image.file}" target="_blank"
+                       rel="noopener noreferrer">
+                        <img src="${image.file}"
+                             alt="${image.caption || ""}"
+                             style="width:100%; height:auto; display:block;">
+                    </a>
+                    <p style="font-size:14px; color:#666;">
+                        ${image.caption || ""}
+                    </p>
+                    <p style="font-size:12px; color:#888;">
+                        ${image.source || ""}
+                    </p>
+                </div>
+            `).join("")}
+        </div>
+    `
+    : "<p>Under construction.</p>"
+}
+            
             <h3>史料來源</h3>
             <p>${record.source || "Under construction."}</p>
 
