@@ -15,3 +15,18 @@ const composerProfiles = {
         source: ""
     }
 };
+
+function renderComposerMenu() {
+    const menu = document.getElementById("composer-menu");
+    if (!menu) return;
+
+    menu.innerHTML = "";
+
+    Object.keys(composerProfiles).forEach(name => {
+        const button = document.createElement("button");
+        button.textContent = name;
+        menu.appendChild(button);
+    });
+}
+
+document.addEventListener("DOMContentLoaded", renderComposerMenu);
