@@ -44,7 +44,7 @@ const soundRecords = [
            source:"",
        },
      ],
-     image:[
+     images:[
          {
              file:"",
              caption:"簡譜",
@@ -424,7 +424,7 @@ const soundRecords = [
            source:"",
        },
     ],
-      image:[
+      images:[
          {
              file:"gesheng-1.jpg",
              caption:"簡譜",
