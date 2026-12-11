@@ -43,7 +43,20 @@ const soundRecords = [
            year:"大概昭和十四-十五年間，具體待考",
            source:"",
        },
-    ]
+     ],
+     image:[
+         {
+             file:"肩1.jpg",
+             caption:"簡譜",
+             source:"",
+         },
+         {
+             file:"肩2.jpg",
+             caption:"簡譜",
+             source:"",
+         },
+     ],
+     
     },
 
      
