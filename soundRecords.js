@@ -46,12 +46,12 @@ const soundRecords = [
      ],
      image:[
          {
-             file:"肩1.jpg",
+             file:"",
              caption:"簡譜",
              source:"",
          },
          {
-             file:"肩2.jpg",
+             file:"",
              caption:"簡譜",
              source:"",
          },
@@ -423,7 +423,19 @@ const soundRecords = [
            year:"昭和十五年·康德七年（1940年）",
            source:"",
        },
-    ]
+    ],
+      image:[
+         {
+             file:"gesheng-1.jpg",
+             caption:"簡譜",
+             source:"",
+         },
+         {
+             file:"gesheng-2.jpg",
+             caption:"簡譜",
+             source:"",
+         },
+     ],
     },
 
     // 他1編
