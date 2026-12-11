@@ -231,7 +231,22 @@ function showRecordDetail(recordIndex) {
             <hr>
 
             <h3>相關圖像</h3>
-            <p>Under construction.</p>
+            ${record.images?.length
+              ? record.images.map(image => `
+                  <div style="margin:16px 0;">
+                      <img src="${image.file}"
+                           alt="${image.caption || ""}"
+                           style="max-width:100%; width:450px; height:auto;">
+                      <p style="font-size:14px; color:#666;">
+                          ${image.caption || ""}
+                      </p>
+                      <p style="font-size:12px; color:#888;">
+                          ${image.source || ""}
+                      </p>
+                  </div>
+              `).join("")
+                : "<p>Under construction.</p>"
+           }
 
             <h3>音源資料</h3>
             
