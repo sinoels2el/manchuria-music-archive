@@ -226,7 +226,48 @@ const soundRecords = [
    },
 
 
-    {title: "满開", date: "1940-02-27", channel: 2, type: "歌曲", categories: ["popular"], notes: "外4曲", source: "", link: ""},
+    {title: "滿園春色", 
+     date: "1940-02-27", 
+     channel: 2, 
+     type: "歌曲", 
+     categories: ["popular"], 
+     notes: "外4曲", 
+     source: "", 
+     link: "",
+     lyrics:`女：滿眼繁華
+     男：紫柁紅嫣
+     女：群芳燦爛
+     男：春色無邊
+     合：好一片良辰美景 好一段歡喜姻緣
+     女：明月下
+     男：明月下
+     女：好花前
+     男：好花前
+     合：雙雙對對似神仙
+     合：人生結合多奇幻 萍水相逢一見情牽
+     合：滿園春色關不住 惜青春莫辜負華年
+     
+     女：桃紅柳暗
+     男：燕舞鶯遷
+     女：屏山繞翠
+     男：玉樹籠煙
+     合：好一片良辰美景 好一段歡喜姻緣
+     女：攜素手
+     男：攜素手
+     女：好花前
+     男：並相肩
+     合：卿卿我我永相憐
+     合：人生結合多奇幻 萍水相逢一見情牽
+     合：滿園春色關不住 惜青春莫辜負華年
+     audio:[
+       {
+           file:"manyuanchunse-langyuxiu/caishaoxu.mp3",
+           singer:"郎毓秀·蔡紹序",
+           year:"昭和十二年·康德四年（1937年）",
+           source:"",
+       },
+    ]
+    },
 
     {title: "太祖之圖", date: "1940-02-27", channel: 2, type: "相声", categories: ["xiangsheng"], performer: "自銀耳", source: "", link: ""},
 
