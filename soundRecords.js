@@ -244,7 +244,15 @@ const soundRecords = [
 
     // 1940年3月4日・第一放送
 
-    {title: "マイオールドケンタッキーホーム", date: "1940-03-04", channel: 1, type: "合唱", categories: ["choral"], source: "", link: ""},
+    {title: "マイオールドケンタッキーホーム", 
+     date: "1940-03-04", 
+     channel: 1, 
+     type: "合唱", 
+     categories: ["choral"], 
+     source: "", 
+     link: "",
+     youtube:"https://www.youtube.com/embed/mn_ncfuKomY",
+    },
 
     {title: "摘草", date: "1940-03-04", channel: 1, type: "箏曲", categories: ["zither"], source: "", link: ""},
 
