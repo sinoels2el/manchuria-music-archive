@@ -599,7 +599,17 @@ const soundRecords = [
 
     {title: "幻想交響曲", date: "1941-03-03", channel: 1, type: "音楽鑑賞", categories: ["appreciation", "orchestral"], composer: "ベルリオーズ", source: "", link: ""},
 
-    {title: "かもめ", date: "1941-03-03", channel: 1, type: "国民歌謡", categories: ["national"], notes: "など", source: "", link: ""},
+    {title: "かもめ", 
+     date: "1941-03-03", 
+     channel: 1, 
+     type: "国民歌謡", 
+     categories: ["national"], 
+     notes: "など", 
+     source: "", 
+     link: "",
+     youtube: "https://www.youtube/embed/irgb8qurkok",
+     lyrics:`,
+    },
 
     {title: "雅楽", date: "1941-03-03", channel: 1, type: "箏曲", categories: ["zither"], source: "", link: ""},
 
