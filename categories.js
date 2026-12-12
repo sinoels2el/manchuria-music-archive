@@ -5,7 +5,8 @@ const soundCategories = [
         name: ["歌曲・歌谣", "歌曲・歌謠", "歌曲・歌謠", "Songs & Vocal Music"],
         children: [
             ["popular", "流行歌曲", "流行歌曲", "流行歌", "Popular Songs"],
-            ["national", "国民歌谣・军歌", "國民歌謠・軍歌", "國民歌謠・軍歌", "National & Military Songs"],
+            ["national", "国民歌谣", "國民歌謠", "国民歌謡", "National Songs"],
+            ["military", "军歌", "軍歌", "軍歌", "Military Songs"],
             ["folk", "民谣", "民謠", "民謠", "Folk Songs"],
             ["choral", "合唱・重唱", "合唱・重唱", "合唱・重唱", "Choral & Ensemble Singing"],
             ["song-suite", "歌谣组曲", "歌謠組曲", "歌謠組曲", "Song Suites"]
