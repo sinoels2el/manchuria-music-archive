@@ -607,6 +607,17 @@ const soundRecords = [
      notes: "など", 
      source: "", 
      link: "",
+     lyrics: `かもめ　かもめ
+     去りゆく　かもめ
+     かくもさみしく　口ずさみ
+     渚はてなく　つたひゆく
+     
+     かもめ　かもめ
+     入日のかたに　ぬれそぼち
+     ぴよろとなくは　かもめどり
+     あはれみやこを　のがれきて
+     海のなぎさを　つたひゆく
+     海のなぎさを　つたひゆく`,
      youtube: "https://www.youtube.com/embed/irgb8qurkok",
      lyrics:"",
     },
