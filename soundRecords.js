@@ -608,7 +608,7 @@ const soundRecords = [
      source: "", 
      link: "",
      youtube: "https://www.youtube/embed/irgb8qurkok",
-     lyrics:`,
+     lyrics:"",
     },
 
     {title: "雅楽", date: "1941-03-03", channel: 1, type: "箏曲", categories: ["zither"], source: "", link: ""},
