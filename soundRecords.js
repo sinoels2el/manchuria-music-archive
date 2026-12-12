@@ -222,15 +222,7 @@ const soundRecords = [
      youtube:"https://www.youtube.com/embed/O1lHx3M7AF8",
     },
 
-    {title: "歌行脚・東海道の巻", 
-     date: "1940-03-02", 
-     channel: 1, 
-     type: "歌謡組曲", 
-     categories: ["song-suite"], 
-     source: "", 
-     link: ""},
-
-    {title: "新門と小鉄", date: "1940-03-02", channel: 1, type: "立体講釈", categories: ["kodan"], source: "", link: ""},
+   {title: "新門と小鉄", date: "1940-03-02", channel: 1, type: "立体講釈", categories: ["kodan"], source: "", link: ""},
 
 
     // 1940年3月3日・第一放送
