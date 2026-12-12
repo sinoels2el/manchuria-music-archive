@@ -113,7 +113,7 @@ const soundRecords = [
      categories: ["choral"], 
      source: "", 
      link: "",
-     youtube:"https://www.youtube.com/bZGMC7CpKVI",
+     youtube:"https://www.youtube.com/embed/bZGMC7CpKVI",
      youtubeSinger:"",
      youtubeYear:"昭和十五年·康德七年（1940年）",
      youtubeSource:"",
