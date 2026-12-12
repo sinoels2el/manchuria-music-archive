@@ -845,7 +845,7 @@ const soundRecords = [
      notes: "放送記録未確認",
      lyrics: [
          {
-             language:"日本語",
+             language:"日本語版",
              title:"滿洲娘",
              lysicrist:"",
              source:"",
@@ -868,7 +868,7 @@ const soundRecords = [
              王さん　待ってゝ　顶戴ネ`,
          },
          {
-             language:"中國語",
+             language:"中文版",
              title:"滿洲姑娘",
              lysicrist:"",
              source:"",
@@ -893,7 +893,7 @@ const soundRecords = [
      ],
      audio:[
        {
-           title:"日本語版",
+           title:"滿洲娘 日本語版",
            language:"日本語",
            file:"滿洲娘-服部富子.mp3",
            singer:"服部富子",
@@ -901,7 +901,7 @@ const soundRecords = [
            source:"",
        },
        {
-           title:"中國語版",
+           title:"滿洲姑娘 中國語版",
            language:"中國語",
            youtube:"https://player.bilibili.com/player.html?bvid=BV1UhyxBAErb&autoplay=0",
            singer:"李香蘭",
