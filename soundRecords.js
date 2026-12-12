@@ -118,7 +118,7 @@ const soundRecords = [
      date: "1940-03-02", 
      channel: 1, 
      type: "二重唱", 
-     categories: ["choral", "national"], 
+     categories: ["choral", "military"], 
      source: "", 
      link: "",
      lyrics:`わが大君に　召されたる
@@ -607,7 +607,7 @@ const soundRecords = [
      notes: "など", 
      source: "", 
      link: "",
-     youtube: "https://www.youtube/embed/irgb8qurkok",
+     youtube: "https://www.youtube.com/embed/irgb8qurkok",
      lyrics:"",
     },
 
