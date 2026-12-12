@@ -619,7 +619,6 @@ const soundRecords = [
      海のなぎさを　つたひゆく
      海のなぎさを　つたひゆく`,
      youtube: "https://www.youtube.com/embed/irgb8qurkok",
-     lyrics:"",
     },
 
     {title: "雅楽", date: "1941-03-03", channel: 1, type: "箏曲", categories: ["zither"], source: "", link: ""},
