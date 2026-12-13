@@ -113,7 +113,7 @@ const soundRecords = [
      categories: ["choral"], 
      source: "", 
      link: "",
-     lyric:`金鵄輝く日本の
+     lyrics:`金鵄輝く日本の
      榮ある光身にうけて
      いまこそ祝へこの朝
      紀元は二千六百年 
