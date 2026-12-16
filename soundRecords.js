@@ -1004,8 +1004,8 @@ const soundRecords = [
        },
      ],
   },
-    {tittle:"滿洲行進曲",
-     date: "1938年12月",
+    {title:"滿洲行進曲",
+     date: "昭和七年（1932年）",
      channel: "",
      type: "軍歌",
      categories: ["military"],
@@ -1056,6 +1056,18 @@ const soundRecords = [
      ともに守らん 満洲を`,
      youtube:"https://www.youtube.com/embed/dqYlhrV6imo",
     },
+
+    {title:"",
+     date: "",
+     channel: "",
+     type: "軍歌",
+     categories: ["military"],
+     source: "",
+     link: "",
+     evidenceStatus: "unverified",
+     notes: "放送記録未確認",
+     lyrics:``,
+     },
 ];
 
     
