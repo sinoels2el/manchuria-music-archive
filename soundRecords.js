@@ -1057,16 +1057,39 @@ const soundRecords = [
      youtube:"https://www.youtube.com/embed/dqYlhrV6imo",
     },
 
-    {title:"",
-     date: "",
+    {title:"満洲開拓の歌",
+     date: "昭和十四年·康德六年（1939年）",
      channel: "",
-     type: "軍歌",
-     categories: ["military"],
+     type: "開拓歌",
+     categories: ["popular","pioneer"],
      source: "",
      link: "",
      evidenceStatus: "unverified",
      notes: "放送記録未確認",
-     lyrics:``,
+     lyrics:`大陸色た　焼きつけた
+     五体がつちり　先駆者の
+     誇りに燃えて　陽があがる
+     ひろい舞台だ　この朝だ
+     やるぞ何処まで　根かぎり
+     
+     花嫁部隊　今日は早や
+     モンペ凛々しい　野良仕度
+     駒よいななけ　雲千里
+     骨を埋める　覚悟なりや
+     住めば都よ　北の空
+     
+     日満むすぶ　日の丸と
+     五色の旗を　組み立てて
+     門もうららな　村景色
+     銃と気負つた　開拓の
+     戦士われらが　気は弾む
+     
+     せまい天地で　あがくより
+     胸もすくよな　大原野
+     拓く男児の　こころ意気
+     見ろよ日每に　伸びてゆく
+     第二の祖國　わが楽土`,
+     youtube:"https://www.youtube.com/embed/-Nvt2RVZ84U",
      },
 ];
 
