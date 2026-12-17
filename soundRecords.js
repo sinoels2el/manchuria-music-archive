@@ -930,7 +930,6 @@ const soundRecords = [
 
     {title: "滿洲娘",
      date: "昭和十三年·康德五年（1938年）",
-     channel: "",
      type: "開拓歌",
      categories: ["popular","pioneer"],
      source: "",
@@ -1006,7 +1005,6 @@ const soundRecords = [
   },
     {title:"滿洲行進曲",
      date: "昭和七年（1932年）",
-     channel: "",
      type: "軍歌",
      categories: ["military"],
      source: "",
@@ -1059,7 +1057,6 @@ const soundRecords = [
 
     {title:"滿洲開拓の歌",
      date: "昭和十四年·康德六年（1939年）",
-     channel: "",
      type: "開拓歌",
      categories: ["popular","pioneer"],
      source: "",
