@@ -1057,7 +1057,7 @@ const soundRecords = [
      youtube:"https://www.youtube.com/embed/dqYlhrV6imo",
     },
 
-    {title:"満洲開拓の歌",
+    {title:"滿洲開拓の歌",
      date: "昭和十四年·康德六年（1939年）",
      channel: "",
      type: "開拓歌",
