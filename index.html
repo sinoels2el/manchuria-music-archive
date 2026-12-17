@@ -776,6 +776,14 @@
             localStorage.getItem("preferredLanguage")||"sc";
         
         setLanguage(savedLanguage);
+        const editorNoteButton = document.querySelector(
+            'button[data-i18n="editor-note"]'
+        );
+        
+        if (editorNoteButton) {
+            showSource(editorNoteButton);
+        }
+        
     </script>
 </body>
 </html>
