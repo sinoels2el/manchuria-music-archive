@@ -445,7 +445,7 @@ const soundRecords = [
      date: "1941-02-26", 
      channel: 1,
      type: "歌謡曲", 
-     categories: ["popular"], 
+     categories: ["pioneer"], 
      notes: "など", 
      source: "",
      link: "",
