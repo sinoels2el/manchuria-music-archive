@@ -1088,6 +1088,39 @@ const soundRecords = [
      第二の祖國　わが楽土`,
      youtube:"https://www.youtube.com/embed/-Nvt2RVZ84U",
      },
+    
+    {title:"興亜三人娘",
+     date: "昭和十五年·康德七年（1940年）",
+     type: "流行歌",
+     categories: ["popular"],
+     source: "",
+     link: "",
+     evidenceStatus: "unverified",
+     notes: "放送記録未確認",
+     lyrics:`奧山彩子：
+     色も香も　かぐわし優し　菊の花
+     窓に開いた　昨日今日
+     誰に便りを　持たせよか
+　　  心たのしき　この便り
+    
+    李香蘭：
+    夢にさえ浮かべて　うれし蘭の花
+    過ぎし思い出　数知れず
+    空にかがやく　星の様に
+    永久に心に　この胸に
+    
+    白光：
+    霜をうけ　雪をくぐりて　梅の花
+    咲いて匂える　その時は
+    光なごみて　春近し
+    たたえたたえて　待てよ君
+    
+    三つの花　寄りそい共に　手をとりて
+    歌う青空　この朝
+    君よ聞かずや　あの鐘を
+    楽しき興亜の　空の鐘`,
+    youtube:"https://www.youtube.com/embed/EXvUvn5wtL0",
+    },
 ];
 
     
