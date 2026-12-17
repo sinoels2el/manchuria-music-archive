@@ -948,8 +948,8 @@ const soundRecords = [
 
     {title: "滿洲娘",
      date: "昭和十三年·康德五年（1938年）",
-     type: "開拓歌",
-     categories: ["popular","pioneer"],
+     type: "流行歌",
+     categories: ["popular"],
      source: "",
      link: "",
      evidenceStatus: "unverified",
