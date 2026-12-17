@@ -13,7 +13,15 @@ const composerProfiles = {
         image: "",
         introduction: ``,
         source: ""
-    }
+    },
+
+    "藤山一郎":{
+        birth:"",
+        death:"",
+        image:"",
+        introduction:``,
+        source:""
+    },
 };
 
 function renderComposerMenu() {
