@@ -322,7 +322,7 @@ const soundRecords = [
      帶不了你 攜不了伊
      再會吧 再會吧
      再會吧巴黎`,
-     youtube: "https://www.youtube.com/xwGuvS8PAFw",
+     youtube: "https://www.youtube.com/embed/xwGuvS8PAFw",
      youtubeSinger: "龔秋霞·黃昏",
      youtubeYear:"昭和七年·大同元年（1932）",
      youtubeSource:"youtube",
