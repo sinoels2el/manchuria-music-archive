@@ -297,14 +297,32 @@ const soundRecords = [
 
     {title: "包公案", date: "1940-02-27", channel: 2, type: "河間太鼓", categories: ["dagu"], performer: "姜蘭芳外一名", source: "", link: ""},
 
-    {title: "告別巴黎", 
+    {title: "別矣巴黎", 
      date: "1940-02-27",
      channel: 2, 
      type: "歌曲", 
      categories: ["popular"], 
      source: "", 
      link: "",
-     youtube: "https://www.youtube.com/embed/amM6n5CC608",
+     lyrics:`再會吧巴黎 再會吧巴黎
+     我愛你 花香人媚 紙醉金迷
+     不忍分離
+     憑你這 萬般旖旎
+     怎奈何 離情難系
+     再見再見 在這一霎間
+     帶不了你 攜不了伊
+     再會吧 再會吧
+     
+     再會吧巴黎 再會吧巴黎
+     我和你 暫時分離 再來定期
+     我希望你
+     比現在還要美麗
+     綰住著我的回憶
+     再見再見 在這一霎間
+     帶不了你 攜不了伊
+     再會吧 再會吧
+     再會吧巴黎`,
+     youtube: "https://www.youtube.com/xwGuvS8PAFw",
      youtubeSinger: "龔秋霞·黃昏",
      youtubeYear:"昭和七年·大同元年（1932）",
      youtubeSource:"youtube",
